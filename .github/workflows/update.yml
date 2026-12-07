@@ -31,7 +31,7 @@ jobs:
       - name: M3U yeniləmə skriptini işə sal
         run: python update_m3u.py
 
-            - name: Dəyişiklikləri GitHub-a göndər
+      - name: Dəyişiklikləri GitHub-a göndər
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
