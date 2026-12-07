@@ -1,1 +1,12 @@
-
+# Alternativ M3U mənbələri
+https://iptv-org.github.io/iptv/countries/tr.m3u
+https://iptv-org.github.io/iptv/countries/ru.m3u
+https://iptv-org.github.io/iptv/countries/az.m3u
+https://boss.com.az/all.m3u
+https://raw.githubusercontent.com/ipstreet312/freeiptv/master/all.m3u
+https://bit.ly/3lbJQo3
+https://m3u.su/rsf
+https://fas-tv.com/ip/avtomini.m3u
+https://iptv-org.github.io/iptv/index.m3u
+https://mth.tc/AUqXc
+https://yt.dunyanin-yabancisi.workers.dev/stream.m3u
