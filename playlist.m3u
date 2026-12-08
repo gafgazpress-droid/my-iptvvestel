@@ -298,6 +298,7 @@ https://yt.dunyanin-yabancisi.workers.dev/YirmidortTV.m3u8
 
 #EXTINF: -1 tvg-id="360.tr" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="TURKİYE 📡", 360 tr
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+
 http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551772
 
 #EXTINF: -1 tvg-id="TV8.tr" tvg-name="TV8" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv8-tr.png" group-title="TURKİYE 📡", TV 8 HD
@@ -1245,10 +1246,10 @@ https://streams.uzunmuhalefet.com/stream/b8da99f4-56ae-4756-b733-b8a8a6099f39.m3
 https://telase.com.tr/garaveli/live/telase/telase/441.ts
 
 #EXTINF:-1 tvg-id="france24-en" tvg-logo="https://iptvx.one/picons/france24.png" group-title="NEWS 📡",France 24
-https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/kckRLh5/bfm.png" group-title="NEWS 📡",BFMTV
-https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?start=LIVE&end=END
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
 
 #EXTINF: -1 tvg-id="one:6683" tvg-name="one:6683" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/BBC_World_News_2022.svg" group-title="NEWS 📡", BBC NEWS 
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
@@ -1463,7 +1464,7 @@ http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/272/index.m3u8
 http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/5068/index.m3u8
 
 #EXTINF:-1 group-title="SETANTA",Setanta sports 2 GE
-http://85.117.61.84/setanta2/index.m3u8
+http://85.117.61.84/setanta3/index.m3u8
 
 #EXTINF:-1 group-title="SETANTA",Setanta Sports 1 GE
 http://85.117.61.97:8000/play/a039/index.m3u8
@@ -1993,7 +1994,7 @@ http://46.32.176.50/ictimaitv/index.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/sg126ZT1/a.png",aztv 
 #EXTGRP:MIX 📡
-http://str.yodacdn.net/azertv/video.m3u8
+http://45.171.108.253:8888/ATV/index.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/8cBDyLJJ/In-Shot-20250209-204416916.png",muz tv
 #EXTGRP:MIX 📡
@@ -2181,7 +2182,7 @@ http://85.117.61.84/zoo/index.m3u8
 http://46.32.176.50/ktoestkto/index.m3u8
 
 #EXTINF:-1 group-title="IZONE", TV 1000
-http://46.32.176.50/tv1000/index.m3u8
+https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 
 #EXTINF:-1 group-title="IZONE", TV 1000 Action
 http://46.32.176.50/tv1000action/index.m3u8
@@ -2247,13 +2248,13 @@ http://46.32.176.50/russkiydetektiv/index.m3u8
 http://85.117.61.84/rusroman/index.m3u8
 
 #EXTINF:-1 group-title="IZONE", Кинохит
-http://46.32.176.50/kinoxit/index.m3u8
+http://mfe01.cliptv.az/dash/Kinohit_SDqwecvrt672.ism/playlist.mpd
 
 #EXTINF:-1 group-title="IZONE", Киносерия HD
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 
 #EXTINF:-1 group-title="IZONE", Киномикс HD
-http://93.170.254.17/Kinomiks/index.m3u8
+http://91.205.196.7:8000/play/a02k
 
 #EXTINF:-1 group-title="IZONE", Киносемья HD
 http://185.121.1.163:8083/Kinosemya/index.m3u8
@@ -2286,7 +2287,7 @@ http://85.117.61.97:8000/play/a013/index.m3u8
 http://46.32.176.50/AmediaPremiumHD/index.m3u8
 
 #EXTINF:-1 group-title="IZONE", Любимое Кино
-http://46.32.176.50/lubimoekino/index.m3u8
+http://213.91.179.28:8000/play/a0af
 
 #EXTINF:-1 group-title="IZONE", Сапфир
 http://46.32.176.50/foxlife/index.m3u8
@@ -2445,7 +2446,7 @@ http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551767
 http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551768
 
 #EXTINF:-1 tvg-name="NOW HD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Ftpsbayxekmes.merlincdn.net%2Fimg%2Flogos%2Flogo.svg&output=png&w=400" group-title="TR ☀️ BONUS",NOW HD
-http://92.114.85.87:8001/play/a013/index.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/nowtvturkiye.m3u8
 
 #EXTINF:-1 tvg-name="Star TV HD" tvg-logo="https://media.startv.com.tr/star-tv/images/android-icon-192x192.png" group-title="TR ☀️ BONUS",Star TV HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
