@@ -615,7 +615,7 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/9207/index.m3u8
 
 #EXTINF:0 tvg-id="16" tvg-logo="http://tv.kubtel.ru/tv_icon/pyatnitsa.png" group-title="РОССИЯ 📡",Пятница
-https://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
+http://5.188.221.43:8080/play/Pyatnica
 
 #EXTINF:-1 tvg-id="moskva-24" tvg-logo="https://iptvx.one/picons/moskva-24.png" group-title="РОССИЯ 📡" ,Москва 24
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/523/index.m3u8
@@ -652,7 +652,7 @@ http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/20018/index.m3u8
 
 #EXTINF:0,ЧЕ!
 #EXTGRP:РОССИЯ 📡
-https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
+http://5.188.221.43:8080/play/che
 
 #EXTINF:0 tvg-id="136" tvg-logo="http://tv.kubtel.ru/tv_icon/subbota.png" group-title="РОССИЯ 📡",Суббота
 #EXTGRP:РОССИЯ 📡
@@ -1470,7 +1470,7 @@ http://85.117.61.84/setanta3/index.m3u8
 http://85.117.61.97:8000/play/a039/index.m3u8
 
 #EXTINF:-1 group-title="SETANTA",Setanta Sports 1 Georgia
-http://158.101.222.193:88/georgia_play.php?id=setanta_georgia
+http://85.117.61.84/setanta2/index.m3u8
 
 #EXTINF:-1 group-title="SETANTA",Setanta Sports 2 Georgia
 http://158.101.222.193:88/georgia_play.php?id=setanta_sports_plus_georgia
@@ -1769,7 +1769,7 @@ http://95.47.155.244:8001/play/a011
 http://85.117.61.84/sts/index.m3u8
 
 #EXTINF:0 tvg-id="14" tvg-logo="http://tv.kubtel.ru/tv_icon/domashniy.png" group-title="MIX 📡",Домашний
-http://95.47.155.244:8001/play/a014
+http://5.188.221.43:8080/play/domashniy
 
 #EXTINF:-1 group-title="MIX 📡",ТВ3
 http://95.47.155.244:8001/play/a015
