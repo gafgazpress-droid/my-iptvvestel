@@ -172,7 +172,7 @@ https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 #EXTGRP:AZERBAYCAN 📡
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 
-#EXTINF: -1 tvg-logo="http://assets.tvcdn.net/27890fa6-d544-401b-8372-05f5215b0dc4.png" group-title="AZERBAYCAN 📡", MTV AZ
+#EXTINF: -1 tvg-logo="https://i.postimg.cc/zGfz2vYK/1000580675.png" group-title="AZERBAYCAN 📡", MTV AZ
 http://flussonic.izone.az:80/muztvaz/mono.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/8cBDyLJJ/In-Shot-20250209-204416916.png" group-title="AZERBAYCAN 📡",Muz tv Az
