@@ -1,0 +1,11 @@
+# Format: ÖLKƏ | KANAL ADI | ƏMƏLİYYAT | YENİ DƏYƏR
+# Əməliyyatlar: logo, url, ad, qrup, yenile, kilidle, sil
+
+# Nümunələr (işlətmək istədiyiniz sətrin əvvəlindəki # işarəsini silin):
+# AZ | aztv HD | logo | https://yeni-logo-linki.png
+# TR | NTV | url | https://oz-linkiniz.m3u8
+# TR | STAR | ad | STAR TV HD
+# AZ | space TV | qrup | AZERBAYCAN
+# TR | DMAX FHD | yenile |
+# TR | NOW | kilidle |
+# RU | NTV | sil |
