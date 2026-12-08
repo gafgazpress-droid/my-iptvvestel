@@ -1095,7 +1095,7 @@ http://91.205.196.7:8000/play/a02w
 http://105894.fly24.be:80/BurakKarakaya/pynW9rPDw1b/76
 
 #EXTINF: -1 tvg-name="7/24 SPOR TV" tvg-logo="https://i.ibb.co/F0Tsz1v/htsportr.png" group-title="FUTBOL ⚽", HT spor
-https://ciner-live.ercdn.net/htspor/htspor.m3u8
+http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 
 #EXTINF: -1 tvg-name="7/24 SPOR TV" tvg-logo="https://tvprofil.com/img/kanali-logo/Spor_Smart_2_TR_logo_v2.png" group-title="FUTBOL ⚽", spor smart 2 HD 
 http://qvnpbz2k.rostelekom.xyz/iptv/PYNV3ND2WZ7YHR/19073/index.m3u
@@ -1272,7 +1272,7 @@ http://79.127.238.228:14093
 https://pubads.g.doubleclick.net/ssai/event/OQfdjUhHSDSlb1fJVzehsQ/master.m3u8
 
 #EXTINF:-1 tvg-id="ERTNews.gr@HD" tvg-logo="https://i.postimg.cc/mgyMDSV2/IMG-d728c6d5-a5ff-4a21-9e9b-73e28c265a90.png" group-title="NEWS 📡",ERT News HD
-https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
 
 #EXTINF: -1 tvg-id="one:2327" tvg-name="one:2327" tvg-logo="https://graph.facebook.com/abcnews.au/picture?width=200&height=200" group-title="NEWS 📡", ABC NEWS 
 https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
@@ -2447,7 +2447,7 @@ http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551767
 http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551768
 
 #EXTINF:-1 tvg-name="NOW HD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Ftpsbayxekmes.merlincdn.net%2Fimg%2Flogos%2Flogo.svg&output=png&w=400" group-title="TR ☀️ BONUS",NOW HD
-https://yt.dunyanin-yabancisi.workers.dev/nowtvturkiye.m3u8
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 
 #EXTINF:-1 tvg-name="Star TV HD" tvg-logo="https://media.startv.com.tr/star-tv/images/android-icon-192x192.png" group-title="TR ☀️ BONUS",Star TV HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
