@@ -1,5 +1,6 @@
 import re
 import subprocess
+import unicodedata
 import concurrent.futures
 import requests
 from difflib import SequenceMatcher
@@ -7,39 +8,51 @@ from difflib import SequenceMatcher
 PLAYLIST_FILE = "playlist.m3u"
 SOURCES_FILE = "sources.txt"
 TIMEOUT_SEC = 8
-MAX_WORKERS = 15
+MAX_WORKERS = 20
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 }
 
 COUNTRY_ALIASES = {
-    "TR": ["tr", "turkey", "türkiyə", "turkiye", "turk"],
+    "TR": ["tr", "turkey", "turkiye", "turk"],
     "RU": ["ru", "russia", "rusiya", "rus"],
-    "AZ": ["az", "azerbaijan", "azərbaycan", "azerbaycan"],
+    "AZ": ["az", "azerbaijan", "azerbaycan", "azeri"],
     "US": ["us", "usa", "united states", "america"],
     "UK": ["uk", "gb", "united kingdom", "england"],
     "DE": ["de", "germany", "almaniya", "deutschland"],
     "UA": ["ua", "ukraine", "ukrayna"],
 }
 
+# İşlək olsa belə, öz ölkəsinin linki ilə yenidən əvəzlənməli olan kanallar
+FORCE_REFRESH_CHANNELS = {
+    "aztv", "spacetv", "space", "mtv", "muztv", "muz",
+    "now", "startvturk", "star", "24tv", "ntv", "tv100", "tvnet", "dmax"
+}
 
-def detect_country(extinf: str, name: str) -> str:
+
+def fold_text(text: str) -> str:
+    """Türk və Azərbaycan hərflərini (İ, ı, ə, ş, ğ, ü, ö, ç) standart latın hərflərinə çevirir."""
+    text = text.replace("İ", "i").replace("I", "i").replace("ı", "i")
+    text = text.replace("Ə", "e").replace("ə", "e")
+    text = unicodedata.normalize("NFKD", text)
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    return text.lower()
+
+
+def detect_country(extinf: str, name: str, default_country: str = "GENERAL") -> str:
     """Kanalın ölkə kodunu (TR, RU, AZ və s.) müəyyən edir."""
-    # 1. tvg-country atributundan yoxla
     m = re.search(r'tvg-country="([^"]+)"', extinf, re.IGNORECASE)
     if m:
-        val = m.group(1).strip().upper()
+        val = fold_text(m.group(1).strip())
         for code, aliases in COUNTRY_ALIASES.items():
-            if val.lower() in aliases or val == code:
+            if val in aliases or val.upper() == code:
                 return code
-        return val
+        return val.upper()
 
-    # 2. group-title və kanal adından yoxla
     group_m = re.search(r'group-title="([^"]+)"', extinf, re.IGNORECASE)
-    text = f"{group_m.group(1) if group_m else ''} {name}".lower()
+    text = fold_text(f"{group_m.group(1) if group_m else ''} {name}")
 
-    # Prefiksləri yoxla (məs: "TR:", "TR |", "[RU]")
     pref = re.match(r'^[\[\(]?([a-z]{2})[\]\)\s:|/-]', text.strip())
     if pref:
         code = pref.group(1).upper()
@@ -51,17 +64,24 @@ def detect_country(extinf: str, name: str) -> str:
             if re.search(rf'\b{re.escape(alias)}\b', text):
                 return code
 
+    return default_country
+
+
+def detect_country_from_url(url: str) -> str:
+    """sources.txt-dəki linkin adından ölkəni təxmin edir (məs: /tr.m3u -> TR)."""
+    lower = url.lower()
+    for code in COUNTRY_ALIASES:
+        if re.search(rf'[/_-]{code.lower()}\.m3u', lower):
+            return code
     return "GENERAL"
 
 
 def detect_quality(extinf: str, name: str) -> str:
-    """Kanalın keyfiyyətini (4K, FHD, HD, SD) ayırd edir."""
-    text = f"{extinf} {name}".upper()
+    """Kanalın keyfiyyətini (4K, HD, SD) ayırd edir."""
+    text = fold_text(f"{extinf} {name}").upper()
     if re.search(r'\b(4K|UHD|2160P?)\b', text):
         return "4K"
-    if re.search(r'\b(FHD|1080P?|FULL\s*HD)\b', text):
-        return "HD"  # FHD və HD uyğun sayıla bilər
-    if re.search(r'\b(HD|720P?)\b', text):
+    if re.search(r'\b(FHD|1080P?|FULL\s*HD|HD|720P?)\b', text):
         return "HD"
     if re.search(r'\b(SD|480P?|360P?|LQ)\b', text):
         return "SD"
@@ -69,19 +89,16 @@ def detect_quality(extinf: str, name: str) -> str:
 
 
 def normalize_name(name: str) -> str:
-    """Müqayisə üçün kanal adından ölkə, keyfiyyət və artıq işarələri təmizləyir."""
-    clean = name.lower()
-    # Ölkə prefikslərini sil
+    """Müqayisə üçün kanal adından ölkə və keyfiyyət sözlərini təmizləyir."""
+    clean = fold_text(name)
     clean = re.sub(r'^[\[\(]?[a-z]{2}[\]\)\s:|/-]+', '', clean)
-    # Keyfiyyət sözlərini sil
-    clean = re.sub(r'\b(4k|uhd|fhd|full\s*hd|hd|sd|1080p?|720p?|480p?|tv)\b', '', clean)
-    # Yalnız hərf və rəqəmləri saxla
-    clean = re.sub(r'[^a-z0-9а-яёəğüöıçş]', '', clean)
+    clean = re.sub(r'\b(4k|uhd|fhd|full\s*hd|hd|sd|1080p?|720p?|480p?)\b', '', clean)
+    clean = re.sub(r'[^a-z0-9а-яё]', '', clean)
     return clean.strip()
 
 
-def parse_m3u(content: str):
-    """M3U mətnini strukturlaşdırılmış siyahıya çevirir (əl ilə edilən etiketləri qoruyur)."""
+def parse_m3u(content: str, default_country: str = "GENERAL"):
+    """M3U mətnini strukturlaşdırılmış siyahıya çevirir."""
     lines = content.splitlines()
     header = "#EXTM3U"
     channels = []
@@ -97,14 +114,13 @@ def parse_m3u(content: str):
         if stripped.startswith("#"):
             current_meta.append(line)
         else:
-            # Bu sətir yayım URL-idir
             extinf_line = next((m for m in current_meta if m.strip().startswith("#EXTINF")), "")
             name = extinf_line.split(",")[-1].strip() if "," in extinf_line else "Unknown"
             channels.append({
-                "meta": current_meta,  # #EXTINF, #EXTVLCOPT və s. hamısını qoruyur
+                "meta": current_meta,
                 "url": stripped,
                 "name": name,
-                "country": detect_country(extinf_line, name),
+                "country": detect_country(extinf_line, name, default_country),
                 "quality": detect_quality(extinf_line, name),
                 "norm_name": normalize_name(name),
             })
@@ -119,7 +135,6 @@ def is_stream_working(url: str) -> bool:
         return False
 
     try:
-        # Əvvəlcə sürətli HTTP HEAD/GET yoxlaması
         r = requests.get(url, headers=HEADERS, stream=True, timeout=5, allow_redirects=True)
         if r.status_code >= 400:
             r.close()
@@ -128,7 +143,6 @@ def is_stream_working(url: str) -> bool:
     except Exception:
         return False
 
-    # Real video/audio axını gəldiyini ffprobe ilə təsdiqlə
     cmd = [
         "ffprobe",
         "-v", "error",
@@ -159,9 +173,10 @@ def fetch_alternative_channels():
         try:
             resp = requests.get(s_url, headers=HEADERS, timeout=15)
             if resp.status_code == 200:
-                _, parsed = parse_m3u(resp.text)
+                def_country = detect_country_from_url(s_url)
+                _, parsed = parse_m3u(resp.text, default_country=def_country)
                 alt_channels.extend(parsed)
-                print(f"Mənbə oxundu: {s_url} ({len(parsed)} kanal)")
+                print(f"Mənbə oxundu: {s_url} ({len(parsed)} kanal, ölkə: {def_country})")
         except Exception as e:
             print(f"Mənbə xətası ({s_url}): {e}")
 
@@ -169,23 +184,22 @@ def fetch_alternative_channels():
 
 
 def find_replacement(target, alt_channels, used_urls):
-    """Ölkə, keyfiyyət və ada görə təkrarlanmayan və işlək alternativ link tapır."""
+    """Yalnız eyni ölkə, uyğun keyfiyyət və ada görə işlək alternativ link tapır."""
     candidates = []
     for alt in alt_channels:
         if alt["url"] in used_urls:
             continue
 
-        # Ölkə uyğunluğu (hər ikisi məlumdursa, mütləq eyni olmalıdır)
-        if target["country"] != "GENERAL" and alt["country"] != "GENERAL":
-            if target["country"] != alt["country"]:
+        # Qəti ölkə yoxlaması: ölkələr mütləq eyni olmalıdır
+        if target["country"] != "GENERAL":
+            if alt["country"] != target["country"]:
                 continue
 
-        # Keyfiyyət uyğunluğu (HD və SD qarışmasın)
+        # Keyfiyyət uyğunluğu
         if target["quality"] != "ANY" and alt["quality"] != "ANY":
             if target["quality"] != alt["quality"]:
                 continue
 
-        # Ad oxşarlığı
         if target["norm_name"] == alt["norm_name"]:
             score = 1.0
         else:
@@ -194,9 +208,8 @@ def find_replacement(target, alt_channels, used_urls):
         if score >= 0.85:
             candidates.append((score, alt))
 
-    # Ən yüksək uyğunluğa görə sırala və yalnız işlək olanı seç
     candidates.sort(key=lambda x: x[0], reverse=True)
-    for _, cand in candidates[:10]:  # Ən yaxşı 10 namizədi yoxla
+    for _, cand in candidates[:10]:
         if is_stream_working(cand["url"]):
             return cand["url"]
 
@@ -209,7 +222,6 @@ def main():
 
     print(f"Ümumi kanal sayı: {len(my_channels)}")
 
-    # 1. Mövcud kanalları paralel şəkildə yoxla
     with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
         results = list(executor.map(lambda c: is_stream_working(c["url"]), my_channels))
 
@@ -217,17 +229,14 @@ def main():
     dead_indices = []
 
     for idx, (ch, working) in enumerate(zip(my_channels, results)):
-        if working and ch["url"] not in used_urls:
+        force_fix = ch["norm_name"] in FORCE_REFRESH_CHANNELS and ch["country"] in ("AZ", "TR")
+        if working and not force_fix and ch["url"] not in used_urls:
             used_urls.add(ch["url"])
-        elif not working:
-            dead_indices.append(idx)
         else:
-            # Eyni link iki kanalda təkrarlanıbsa, ikincisini yenilənməyə göndər
             dead_indices.append(idx)
 
-    print(f"İşlək: {len(my_channels) - len(dead_indices)} | Yenilənməli: {len(dead_indices)}")
+    print(f"İşlək (toxunulmayan): {len(my_channels) - len(dead_indices)} | Yenilənməli: {len(dead_indices)}")
 
-    # 2. Yalnız dayanmış kanallar varsa, alternativ mənbələri çək
     if dead_indices:
         alt_channels = fetch_alternative_channels()
         for idx in dead_indices:
@@ -239,8 +248,8 @@ def main():
                 used_urls.add(new_url)
             else:
                 print(f"[TAPILMADI] {ch['country']} | {ch['name']} (köhnə link saxlanıldı)")
+                used_urls.add(ch["url"])
 
-    # 3. Yenilənmiş playlist.m3u faylını yaz
     with open(PLAYLIST_FILE, "w", encoding="utf-8") as f:
         f.write(f"{header}\n")
         for ch in my_channels:
