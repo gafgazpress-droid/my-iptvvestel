@@ -1,3 +1,4 @@
+import sys
 import re
 import subprocess
 import unicodedata
@@ -7,6 +8,7 @@ from difflib import SequenceMatcher
 
 PLAYLIST_FILE = "playlist.m3u"
 SOURCES_FILE = "sources.txt"
+EDITS_FILE = "edits.txt"
 TIMEOUT_SEC = 8
 MAX_WORKERS = 20
 
@@ -24,15 +26,8 @@ COUNTRY_ALIASES = {
     "UA": ["ua", "ukraine", "ukrayna"],
 }
 
-# İşlək olsa belə, öz ölkəsinin linki ilə yenidən əvəzlənməli olan kanallar
-FORCE_REFRESH_CHANNELS = {
-    "aztv", "spacetv", "space", "mtv", "muztv", "muz",
-    "now", "startvturk", "star", "24tv", "ntv", "tv100", "tvnet", "dmax"
-}
-
 
 def fold_text(text: str) -> str:
-    """Türk və Azərbaycan hərflərini (İ, ı, ə, ş, ğ, ü, ö, ç) standart latın hərflərinə çevirir."""
     text = text.replace("İ", "i").replace("I", "i").replace("ı", "i")
     text = text.replace("Ə", "e").replace("ə", "e")
     text = unicodedata.normalize("NFKD", text)
@@ -41,7 +36,6 @@ def fold_text(text: str) -> str:
 
 
 def detect_country(extinf: str, name: str, default_country: str = "GENERAL") -> str:
-    """Kanalın ölkə kodunu (TR, RU, AZ və s.) müəyyən edir."""
     m = re.search(r'tvg-country="([^"]+)"', extinf, re.IGNORECASE)
     if m:
         val = fold_text(m.group(1).strip())
@@ -68,7 +62,6 @@ def detect_country(extinf: str, name: str, default_country: str = "GENERAL") -> 
 
 
 def detect_country_from_url(url: str) -> str:
-    """sources.txt-dəki linkin adından ölkəni təxmin edir (məs: /tr.m3u -> TR)."""
     lower = url.lower()
     for code in COUNTRY_ALIASES:
         if re.search(rf'[/_-]{code.lower()}\.m3u', lower):
@@ -77,7 +70,6 @@ def detect_country_from_url(url: str) -> str:
 
 
 def detect_quality(extinf: str, name: str) -> str:
-    """Kanalın keyfiyyətini (4K, HD, SD) ayırd edir."""
     text = fold_text(f"{extinf} {name}").upper()
     if re.search(r'\b(4K|UHD|2160P?)\b', text):
         return "4K"
@@ -89,7 +81,6 @@ def detect_quality(extinf: str, name: str) -> str:
 
 
 def normalize_name(name: str) -> str:
-    """Müqayisə üçün kanal adından ölkə və keyfiyyət sözlərini təmizləyir."""
     clean = fold_text(name)
     clean = re.sub(r'^[\[\(]?[a-z]{2}[\]\)\s:|/-]+', '', clean)
     clean = re.sub(r'\b(4k|uhd|fhd|full\s*hd|hd|sd|1080p?|720p?|480p?)\b', '', clean)
@@ -98,7 +89,6 @@ def normalize_name(name: str) -> str:
 
 
 def parse_m3u(content: str, default_country: str = "GENERAL"):
-    """M3U mətnini strukturlaşdırılmış siyahıya çevirir."""
     lines = content.splitlines()
     header = "#EXTM3U"
     channels = []
@@ -116,6 +106,7 @@ def parse_m3u(content: str, default_country: str = "GENERAL"):
         else:
             extinf_line = next((m for m in current_meta if m.strip().startswith("#EXTINF")), "")
             name = extinf_line.split(",")[-1].strip() if "," in extinf_line else "Unknown"
+            locked = any("#LOCKED" in m.upper() or "# LOCKED" in m.upper() for m in current_meta)
             channels.append({
                 "meta": current_meta,
                 "url": stripped,
@@ -123,14 +114,31 @@ def parse_m3u(content: str, default_country: str = "GENERAL"):
                 "country": detect_country(extinf_line, name, default_country),
                 "quality": detect_quality(extinf_line, name),
                 "norm_name": normalize_name(name),
+                "locked": locked,
             })
             current_meta = []
 
     return header, channels
 
 
+def set_extinf_attr(extinf_line: str, attr: str, value: str) -> str:
+    pattern = rf'{attr}="[^"]*"'
+    if re.search(pattern, extinf_line, re.IGNORECASE):
+        return re.sub(pattern, f'{attr}="{value}"', extinf_line, flags=re.IGNORECASE)
+    if "," in extinf_line:
+        head, tail = extinf_line.rsplit(",", 1)
+        return f'{head} {attr}="{value}",{tail}'
+    return f'{extinf_line} {attr}="{value}"'
+
+
+def set_extinf_name(extinf_line: str, new_name: str) -> str:
+    if "," in extinf_line:
+        head, _ = extinf_line.rsplit(",", 1)
+        return f"{head},{new_name}"
+    return f"{extinf_line},{new_name}"
+
+
 def is_stream_working(url: str) -> bool:
-    """Linkin həqiqətən işlək olub-olmadığını ffprobe ilə yoxlayır."""
     if not url.startswith(("http://", "https://")) or "placeholder" in url:
         return False
 
@@ -144,12 +152,8 @@ def is_stream_working(url: str) -> bool:
         return False
 
     cmd = [
-        "ffprobe",
-        "-v", "error",
-        "-user_agent", HEADERS["User-Agent"],
-        "-show_entries", "stream=codec_type",
-        "-of", "default=noprint_wrappers=1",
-        "-i", url
+        "ffprobe", "-v", "error", "-user_agent", HEADERS["User-Agent"],
+        "-show_entries", "stream=codec_type", "-of", "default=noprint_wrappers=1", "-i", url
     ]
     try:
         res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=TIMEOUT_SEC)
@@ -160,13 +164,11 @@ def is_stream_working(url: str) -> bool:
 
 
 def fetch_alternative_channels():
-    """sources.txt faylındakı alternativ M3U linklərindən kanalları çəkir."""
     alt_channels = []
     try:
         with open(SOURCES_FILE, "r", encoding="utf-8") as f:
             source_urls = [line.strip() for line in f if line.strip() and not line.strip().startswith("#")]
     except FileNotFoundError:
-        print("sources.txt tapılmadı.")
         return []
 
     for s_url in source_urls:
@@ -176,7 +178,6 @@ def fetch_alternative_channels():
                 def_country = detect_country_from_url(s_url)
                 _, parsed = parse_m3u(resp.text, default_country=def_country)
                 alt_channels.extend(parsed)
-                print(f"Mənbə oxundu: {s_url} ({len(parsed)} kanal, ölkə: {def_country})")
         except Exception as e:
             print(f"Mənbə xətası ({s_url}): {e}")
 
@@ -184,27 +185,16 @@ def fetch_alternative_channels():
 
 
 def find_replacement(target, alt_channels, used_urls):
-    """Yalnız eyni ölkə, uyğun keyfiyyət və ada görə işlək alternativ link tapır."""
     candidates = []
     for alt in alt_channels:
         if alt["url"] in used_urls:
             continue
+        if target["country"] != "GENERAL" and alt["country"] != target["country"]:
+            continue
+        if target["quality"] != "ANY" and alt["quality"] != "ANY" and target["quality"] != alt["quality"]:
+            continue
 
-        # Qəti ölkə yoxlaması: ölkələr mütləq eyni olmalıdır
-        if target["country"] != "GENERAL":
-            if alt["country"] != target["country"]:
-                continue
-
-        # Keyfiyyət uyğunluğu
-        if target["quality"] != "ANY" and alt["quality"] != "ANY":
-            if target["quality"] != alt["quality"]:
-                continue
-
-        if target["norm_name"] == alt["norm_name"]:
-            score = 1.0
-        else:
-            score = SequenceMatcher(None, target["norm_name"], alt["norm_name"]).ratio()
-
+        score = 1.0 if target["norm_name"] == alt["norm_name"] else SequenceMatcher(None, target["norm_name"], alt["norm_name"]).ratio()
         if score >= 0.85:
             candidates.append((score, alt))
 
@@ -212,30 +202,123 @@ def find_replacement(target, alt_channels, used_urls):
     for _, cand in candidates[:10]:
         if is_stream_working(cand["url"]):
             return cand["url"]
-
     return None
 
 
+def apply_manual_edits(my_channels):
+    """edits.txt faylındakı əl ilə yazılmış dəyişiklikləri icra edir."""
+    try:
+        with open(EDITS_FILE, "r", encoding="utf-8") as f:
+            lines = f.read().splitlines()
+    except FileNotFoundError:
+        return my_channels
+
+    new_edit_lines = []
+    alt_channels = None
+    used_urls = {ch["url"] for ch in my_channels}
+    to_delete = set()
+
+    for line in lines:
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            new_edit_lines.append(line)
+            continue
+
+        parts = [p.strip() for p in stripped.split("|")]
+        if len(parts) < 3:
+            new_edit_lines.append(line)
+            continue
+
+        country_req = parts[0].upper()
+        name_req = normalize_name(parts[1])
+        action = fold_text(parts[2])
+        value = parts[3] if len(parts) > 3 else ""
+
+        matched = False
+        for idx, ch in enumerate(my_channels):
+            if country_req not in ("ALL", "ANY", "") and ch["country"] != country_req:
+                continue
+            if ch["norm_name"] != name_req and fold_text(ch["name"]) != fold_text(parts[1]):
+                continue
+
+            matched = True
+            ext_idx = next((i for i, m in enumerate(ch["meta"]) if m.strip().startswith("#EXTINF")), None)
+
+            if action == "logo" and ext_idx is not None and value:
+                ch["meta"][ext_idx] = set_extinf_attr(ch["meta"][ext_idx], "tvg-logo", value)
+            elif action == "qrup" and ext_idx is not None and value:
+                ch["meta"][ext_idx] = set_extinf_attr(ch["meta"][ext_idx], "group-title", value)
+                ch["country"] = detect_country(ch["meta"][ext_idx], ch["name"])
+            elif action == "ad" and ext_idx is not None and value:
+                ch["meta"][ext_idx] = set_extinf_name(ch["meta"][ext_idx], value)
+                ch["name"] = value
+                ch["norm_name"] = normalize_name(value)
+            elif action == "url" and value:
+                ch["url"] = value
+            elif action == "kilidle":
+                if not ch["locked"]:
+                    ch["meta"].insert(0, "#LOCKED")
+                    ch["locked"] = True
+            elif action == "sil":
+                to_delete.add(idx)
+            elif action == "yenile":
+                if alt_channels is None:
+                    alt_channels = fetch_alternative_channels()
+                new_url = find_replacement(ch, alt_channels, used_urls - {ch["url"]})
+                if new_url:
+                    ch["url"] = new_url
+                    used_urls.add(new_url)
+
+        status = "İCRA EDİLDİ" if matched else "KANAL TAPILMADI"
+        new_edit_lines.append(f"# [{status}] {stripped}")
+        print(f"[{status}] {stripped}")
+
+    with open(EDITS_FILE, "w", encoding="utf-8") as f:
+        f.write("\n".join(new_edit_lines) + "\n")
+
+    return [ch for i, ch in enumerate(my_channels) if i not in to_delete]
+
+
+def save_playlist(header, channels):
+    with open(PLAYLIST_FILE, "w", encoding="utf-8") as f:
+        f.write(f"{header}\n")
+        for ch in channels:
+            for meta_line in ch["meta"]:
+                f.write(f"{meta_line}\n")
+            f.write(f"{ch['url']}\n\n")
+
+
 def main():
+    edits_only = "--edits-only" in sys.argv
+
     with open(PLAYLIST_FILE, "r", encoding="utf-8") as f:
         header, my_channels = parse_m3u(f.read())
 
-    print(f"Ümumi kanal sayı: {len(my_channels)}")
+    # 1. edits.txt faylındakı istəkləri tətbiq et
+    my_channels = apply_manual_edits(my_channels)
 
+    if edits_only:
+        save_playlist(header, my_channels)
+        print("Yalnız edits.txt dəyişiklikləri tətbiq olundu.")
+        return
+
+    # 2. Gündəlik tam yoxlama
+    print(f"Ümumi kanal sayı: {len(my_channels)}")
     with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
-        results = list(executor.map(lambda c: is_stream_working(c["url"]), my_channels))
+        results = list(executor.map(lambda c: True if c["locked"] else is_stream_working(c["url"]), my_channels))
 
     used_urls = set()
     dead_indices = []
 
     for idx, (ch, working) in enumerate(zip(my_channels, results)):
-        force_fix = ch["norm_name"] in FORCE_REFRESH_CHANNELS and ch["country"] in ("AZ", "TR")
-        if working and not force_fix and ch["url"] not in used_urls:
+        if ch["locked"]:
+            used_urls.add(ch["url"])
+        elif working and ch["url"] not in used_urls:
             used_urls.add(ch["url"])
         else:
             dead_indices.append(idx)
 
-    print(f"İşlək (toxunulmayan): {len(my_channels) - len(dead_indices)} | Yenilənməli: {len(dead_indices)}")
+    print(f"İşlək: {len(my_channels) - len(dead_indices)} | Yenilənməli: {len(dead_indices)}")
 
     if dead_indices:
         alt_channels = fetch_alternative_channels()
@@ -247,15 +330,10 @@ def main():
                 ch["url"] = new_url
                 used_urls.add(new_url)
             else:
-                print(f"[TAPILMADI] {ch['country']} | {ch['name']} (köhnə link saxlanıldı)")
+                print(f"[TAPILMADI] {ch['country']} | {ch['name']}")
                 used_urls.add(ch["url"])
 
-    with open(PLAYLIST_FILE, "w", encoding="utf-8") as f:
-        f.write(f"{header}\n")
-        for ch in my_channels:
-            for meta_line in ch["meta"]:
-                f.write(f"{meta_line}\n")
-            f.write(f"{ch['url']}\n\n")
+    save_playlist(header, my_channels)
 
 
 if __name__ == "__main__":
