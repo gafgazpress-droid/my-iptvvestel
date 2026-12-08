@@ -595,9 +595,9 @@ http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/D7w9h7Q/rt.png",Russia Today HD
 #EXTGRP:РОССИЯ 📡
 https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
-
+#LOCKED
 #EXTINF:-1  group-title="РОССИЯ 📡"  tvg-id="deutsche-welle-eu"  tvg-logo="https://iptvx.one/picons/deutsche-welle-eu.png" ,DW Russia HD
-https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
 
 #EXTINF: -1 tvg-id="RBKTV.ru" tvg-name="РБК" tvg-logo="http://stb.ru-tv.site/images/logo_chanel/RBK200.png" group-title="РОССИЯ 📡", РБК
 http://online.video.rbc.ru/online/rbctvhd.m3u8
