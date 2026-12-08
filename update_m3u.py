@@ -12,6 +12,9 @@ EDITS_FILE = "edits.txt"
 TIMEOUT_SEC = 8
 MAX_WORKERS = 20
 
+# Linkləri heç vaxt avtomatik dəyişməyəcək qruplar (kiçik hərflərlə)
+LOCKED_GROUPS = {"россия"}
+
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 }
@@ -106,7 +109,12 @@ def parse_m3u(content: str, default_country: str = "GENERAL"):
         else:
             extinf_line = next((m for m in current_meta if m.strip().startswith("#EXTINF")), "")
             name = extinf_line.split(",")[-1].strip() if "," in extinf_line else "Unknown"
-            locked = any("#LOCKED" in m.upper() or "# LOCKED" in m.upper() for m in current_meta)
+            group_m = re.search(r'group-title="([^"]+)"', extinf_line, re.IGNORECASE)
+            group_name = fold_text(group_m.group(1).strip()) if group_m else ""
+            locked = (
+                any("#LOCKED" in m.upper() or "# LOCKED" in m.upper() for m in current_meta)
+                or any(g in group_name for g in LOCKED_GROUPS)
+            )
             channels.append({
                 "meta": current_meta,
                 "url": stripped,
@@ -205,8 +213,32 @@ def find_replacement(target, alt_channels, used_urls):
     return None
 
 
+def match_channel(ch, scope: str, name_pattern: str) -> bool:
+    """Kanalın qrup/ölkə və qismən ad şablonuna (* ilə) uyğunluğunu yoxlayır."""
+    scope_up = scope.strip().upper()
+    if scope_up.startswith("QRUP:"):
+        target_group = fold_text(scope.split(":", 1)[1].strip())
+        group_m = re.search(r'group-title="([^"]+)"', " ".join(ch["meta"]), re.IGNORECASE)
+        ch_group = fold_text(group_m.group(1).strip()) if group_m else ""
+        if target_group not in ch_group:
+            return False
+    elif scope_up not in ("ALL", "ANY", "*"):
+        if ch["country"] != scope_up:
+            return False
+
+    pat = fold_text(name_pattern.strip())
+    ch_name_folded = fold_text(ch["name"])
+
+    if pat == "*":
+        return True
+    if "*" in pat:
+        regex_pat = "^" + ".*".join(re.escape(part) for part in pat.split("*")) + "$"
+        return bool(re.match(regex_pat, ch_name_folded))
+    return ch["norm_name"] == normalize_name(name_pattern) or ch_name_folded == pat
+
+
 def apply_manual_edits(my_channels):
-    """edits.txt faylındakı əl ilə yazılmış dəyişiklikləri icra edir."""
+    """edits.txt faylındakı qrup, qismən ad və ardıcıl (url_sira/logo_sira) əmrlərini icra edir."""
     try:
         with open(EDITS_FILE, "r", encoding="utf-8") as f:
             lines = f.read().splitlines()
@@ -229,19 +261,35 @@ def apply_manual_edits(my_channels):
             new_edit_lines.append(line)
             continue
 
-        country_req = parts[0].upper()
-        name_req = normalize_name(parts[1])
-        action = fold_text(parts[2])
+        scope_req, name_pat, action = parts[0], parts[1], fold_text(parts[2])
         value = parts[3] if len(parts) > 3 else ""
 
-        matched = False
+        if action in ("url_sira", "logo_sira"):
+            names = [n.strip() for n in name_pat.split(",") if n.strip()]
+            values = [v.strip() for v in value.split(",") if v.strip()]
+            matched_count = 0
+            for n, v in zip(names, values):
+                pat_to_use = n if "*" in n else f"*{n}*"
+                for ch in my_channels:
+                    if match_channel(ch, scope_req, pat_to_use):
+                        ext_idx = next((i for i, m in enumerate(ch["meta"]) if m.strip().startswith("#EXTINF")), None)
+                        if action == "url_sira":
+                            ch["url"] = v
+                        elif action == "logo_sira" and ext_idx is not None:
+                            ch["meta"][ext_idx] = set_extinf_attr(ch["meta"][ext_idx], "tvg-logo", v)
+                        matched_count += 1
+                        break
+            status = f"İCRA EDİLDİ ({matched_count} kanal)" if matched_count > 0 else "KANAL TAPILMADI"
+            new_edit_lines.append(f"# [{status}] {stripped}")
+            print(f"[{status}] {stripped}")
+            continue
+
+        matched_count = 0
         for idx, ch in enumerate(my_channels):
-            if country_req not in ("ALL", "ANY", "") and ch["country"] != country_req:
-                continue
-            if ch["norm_name"] != name_req and fold_text(ch["name"]) != fold_text(parts[1]):
+            if not match_channel(ch, scope_req, name_pat):
                 continue
 
-            matched = True
+            matched_count += 1
             ext_idx = next((i for i, m in enumerate(ch["meta"]) if m.strip().startswith("#EXTINF")), None)
 
             if action == "logo" and ext_idx is not None and value:
@@ -253,6 +301,12 @@ def apply_manual_edits(my_channels):
                 ch["meta"][ext_idx] = set_extinf_name(ch["meta"][ext_idx], value)
                 ch["name"] = value
                 ch["norm_name"] = normalize_name(value)
+            elif action == "ad_evez" and ext_idx is not None and "->" in value:
+                old_part, new_part = [v.strip() for v in value.split("->", 1)]
+                updated_name = re.sub(re.escape(old_part), new_part, ch["name"], flags=re.IGNORECASE)
+                ch["meta"][ext_idx] = set_extinf_name(ch["meta"][ext_idx], updated_name)
+                ch["name"] = updated_name
+                ch["norm_name"] = normalize_name(updated_name)
             elif action == "url" and value:
                 ch["url"] = value
             elif action == "kilidle":
@@ -269,7 +323,7 @@ def apply_manual_edits(my_channels):
                     ch["url"] = new_url
                     used_urls.add(new_url)
 
-        status = "İCRA EDİLDİ" if matched else "KANAL TAPILMADI"
+        status = f"İCRA EDİLDİ ({matched_count} kanal)" if matched_count > 0 else "KANAL TAPILMADI"
         new_edit_lines.append(f"# [{status}] {stripped}")
         print(f"[{status}] {stripped}")
 
@@ -294,7 +348,6 @@ def main():
     with open(PLAYLIST_FILE, "r", encoding="utf-8") as f:
         header, my_channels = parse_m3u(f.read())
 
-    # 1. edits.txt faylındakı istəkləri tətbiq et
     my_channels = apply_manual_edits(my_channels)
 
     if edits_only:
@@ -302,7 +355,6 @@ def main():
         print("Yalnız edits.txt dəyişiklikləri tətbiq olundu.")
         return
 
-    # 2. Gündəlik tam yoxlama
     print(f"Ümumi kanal sayı: {len(my_channels)}")
     with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
         results = list(executor.map(lambda c: True if c["locked"] else is_stream_working(c["url"]), my_channels))
