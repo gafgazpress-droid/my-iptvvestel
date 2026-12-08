@@ -389,7 +389,7 @@ https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 https://yt.dunyanin-yabancisi.workers.dev/haberturktv.m3u8
 
 #EXTINF: -1 tvg-id="NTV.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b5/NTV_logo.png" group-title="TURKİYE 📡", NTV HD
-https://dogus.daioncdn.net/ntv/ntv.m3u8?app=7c4bb802-0c41-409e-8cd2-799984995694
+https://yt.dunyanin-yabancisi.workers.dev/NTV.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0N7yKbzF/ei-1792516067077-removebg-preview.png" group-title="TURKİYE 📡",NTV
 https://yt.dunyanin-yabancisi.workers.dev/NTV.m3u8
@@ -682,7 +682,7 @@ https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8
 http://flussonic.izone.az:80/rutv/mono.m3u8
 
 #EXTINF:-1  group-title="РОССИЯ 📡"  tvg-id="tv3-ru" ,ТВ3
-https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8
+http://31.131.141.195:8000/play/a002/index.m3u8
 
 #EXTINF:0 group-title="РОССИЯ 📡"  tvg-id="ru-tv" tvg-logo="http://tv.kubtel.ru/tv_icon/tv3HD.png",ТВ-3 HD
 http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/5033/index.m3u8
@@ -772,7 +772,7 @@ http://nue01-edge01.itdc.ge/rustavi2hqnew/mpegts
 https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
 
 #EXTINF: -1 tvg-id="tvteam_:GE: Mtavari Arkhi HD" tvg-name="tvteam_:GE: Mtavari Arkhi HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7b/TV_Formula_-_Official_Logo.png" group-title="MDB 📡", Formula tv
-https://tv.cdn.xsg.ge/c4635/TVFormula/playlist.m3u8
+https://tv.cdn.xsg.ge/c4635/TVFormula/tracks-v1a1/index.m3u8
 
 #EXTINF:-1 group-title="MDB 📡",FREEДОМ
 https://dash2.antik.sk/live/test_uatv/playlist.m3u8
@@ -1006,7 +1006,7 @@ http://line.team-tv.link:80/jLKLjOvdU/beAi6ilBrs/2089
 https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 
 #EXTINF: -1 tvg-id="ASpor.tr" tvg-name="A Spor" tvg-logo="http://assets.tvcdn.net/14f4941c-00e7-4662-9a21-8203dc37b51a.png" group-title="FUTBOL ⚽", A Spor
-https://yt.dunyanin-yabancisi.workers.dev/ASpor.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/htspor.m3u8
 
 #EXTINF:-1 group-title="FUTBOL ⚽" tvg-logo="https://i.imgur.com/ZhkZzLf.png",a spor HD
 https://yt.dunyanin-yabancisi.workers.dev/htspor.m3u8
@@ -1269,10 +1269,10 @@ http://79.127.238.228:14093
 https://pubads.g.doubleclick.net/ssai/event/OQfdjUhHSDSlb1fJVzehsQ/master.m3u8
 
 #EXTINF:-1 tvg-id="ERTNews.gr@HD" tvg-logo="https://i.postimg.cc/mgyMDSV2/IMG-d728c6d5-a5ff-4a21-9e9b-73e28c265a90.png" group-title="NEWS 📡",ERT News HD
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
+https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
 
 #EXTINF: -1 tvg-id="one:2327" tvg-name="one:2327" tvg-logo="https://graph.facebook.com/abcnews.au/picture?width=200&height=200" group-title="NEWS 📡", ABC NEWS 
-https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 
 #EXTINF:-1 group-title="NEWS 📡" tvg-logo="https://i.imgur.com/Wc5Z3iS.png",WION
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
@@ -1959,7 +1959,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p.m3u8
 #EXTINF:-1 tvg-id="androstreamliveas" tvg-name="A Spor" group-title="MIX 📡",A Spor
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referrer=https://netspor.co/
-https://netsporlist.koprulu2.workers.dev/?id=androstreamliveas.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/ASpor.m3u8
 
 #EXTINF: -1 tvg-logo="https://i.ibb.co/Ln92Dj2/Ekoltv.png" group-title="MIX 📡", EKOL TV
 https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8
@@ -2390,7 +2390,7 @@ http://85.117.61.97:8000/play/a01r/index.m3u8
 http://85.117.61.84/mult/index.m3u8
 
 #EXTINF:-1 group-title="IZONE", 2x2
-http://46.32.176.50/2x2/index.m3u8
+http://5.188.221.43:8080/play/2x2
 
 #EXTINF:-1 group-title="IZONE", Ani
 http://185.46.16.239:8000/Ani
