@@ -60,7 +60,7 @@ http://109.205.166.68/server124/aztv/index3.m3u8?st=AzGSZjk1DpXY1SLc1m4OvA&e=167
 #EXTINF: -1 tvg-logo="https://i.imgur.com/vvRXNTp.png" group-title="AZERBAYCAN 📡", AzTV FHD
 http://qvnpbz2k.rostelekom.xyz/iptv/PYNV3ND2WZ7YHR/966/index.m3u
 
-#EXTINF:0 tvg-logo="https://i.postimg.cc/NfchFRvz/Aztv.png" group-title="AZERBAYCAN 📡",AzTV ᴴᴰ 
+#EXTINF:0 tvg-logo="https://i.postimg.cc/NfchFRvz/Aztv.png" group-title="AZERBAYCAN 📡",AzTV HD AZ
 #EXTGRP:AZERBAYCAN 📡
 http://45.171.108.253:8888/ATV/index.m3u8
 
@@ -122,7 +122,7 @@ http://flussonic.izone.az:80/xezertv/mono.m3u8
 #EXTGRP:AZERBAYCAN 📡
 http://185.32.44.154/xezertv/index.m3u8
 
-#EXTINF: -1 tvg-id="2553" tvg-logo="http://cdn.server-iptv.live/logo/tv/space-tv.png" group-title="AZERBAYCAN 📡", Space TV
+#EXTINF: -1 tvg-id="2553" tvg-logo="http://cdn.server-iptv.live/logo/tv/space-tv.png" group-title="AZERBAYCAN 📡", Space TV HD
 http://45.171.64.30:6060/play/a04n/index.m3u8
 
 #EXTINF:-1 group-title="AZERBAYCAN 📡" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Space_TV_loqosu_%282021-2023%29.png/250px-Space_TV_loqosu_%282021-2023%29.png",Space TV AZ
@@ -154,7 +154,7 @@ http://str.yodacdn.net/biznestv/tracks-v1a1/mono.ts.m3u8
 
 http://185.32.44.154/biznestv/index.m3u8
 
-#EXTINF: -1 tvg-id="2557" tvg-logo="https://upload.wikimedia.org/wikipedia/az/a/af/M%C9%99d%C9%99niyy%C9%99t_TV_loqo.png" group-title="AZERBAYCAN 📡", MEDENİYYET TV 
+#EXTINF: -1 tvg-id="2557" tvg-logo="https://upload.wikimedia.org/wikipedia/az/a/af/M%C9%99d%C9%99niyy%C9%99t_TV_loqo.png" group-title="AZERBAYCAN 📡", Medeniyyet TV 
 http://str.yodacdn.net/medeniyyettele/index.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/0Q12yXPJ/M-d-niyy-t-TV-loqo.png" group-title="AZERBAYCAN 📡", MƏDƏNİYYƏT TV ᴴᴰ 
@@ -172,10 +172,10 @@ https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 #EXTGRP:AZERBAYCAN 📡
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 
-#EXTINF: -1 tvg-logo="http://assets.tvcdn.net/27890fa6-d544-401b-8372-05f5215b0dc4.png" group-title="AZERBAYCAN 📡", MTV
+#EXTINF: -1 tvg-logo="http://assets.tvcdn.net/27890fa6-d544-401b-8372-05f5215b0dc4.png" group-title="AZERBAYCAN 📡", MTV AZ
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/costamesa/G0075_002/playlist.m3u8
 
-#EXTINF:0 tvg-logo="https://i.postimg.cc/8cBDyLJJ/In-Shot-20250209-204416916.png" group-title="AZERBAYCAN 📡",Muz tv
+#EXTINF:0 tvg-logo="https://i.postimg.cc/8cBDyLJJ/In-Shot-20250209-204416916.png" group-title="AZERBAYCAN 📡",Muz tv Az
 #EXTGRP:AZERBAYCAN 📡
 https://stream8.cinerama.uz/1200/tracks-v1a1/mono.m3u8
 
@@ -254,13 +254,13 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=da2109ea-5dfe-4107-89ab-23
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/1/1c/KANALD_HD.png"group-title="TURKİYE 📡", KANAL D HD 
 https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
 
-#EXTINF:-1 group-title="TURKİYE 📡", kanal D
+#EXTINF:-1 group-title="TURKİYE 📡", kanal D TR
 https://yt.dunyanin-yabancisi.workers.dev/kanald.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/THj0Jrg/eurod22.png"group-title="TURKİYE 📡",EURO D
 http://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://dsmart-static-v2.ercdn.net/content/2/HH/11906/Thumbnail.png?v=638433526771493494" group-title="TURKİYE 📡",NOW 
+#EXTINF:-1 tvg-logo="https://dsmart-static-v2.ercdn.net/content/2/HH/11906/Thumbnail.png?v=638433526771493494" group-title="TURKİYE 📡",NOW tr
 http://45.122.122.61:8080/UPNOW/video.m3u8
 
 #EXTINF:0 tvg-id="fox-hd-tr" tvg-logo="http://cdn.server-iptv.live/logo/tv/fox-hd-tr.png" group-title="TURKİYE 📡",FOX TV
@@ -273,7 +273,7 @@ http://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8
 #EXTGRP:TURKİYE 📡
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ac/Logo_Star_TV_ab_2002.svg/revision/latest?cb=20201003104711" group-title="TURKİYE 📡",STAR
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ac/Logo_Star_TV_ab_2002.svg/revision/latest?cb=20201003104711" group-title="TURKİYE 📡",STAR TR
 http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/YqBp9gzF/1000544387-removebg-preview.png" group-title="TURKİYE 📡",ATV AVRUPA
@@ -287,16 +287,16 @@ https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/6/6e/ATV_HD_%282011-.n.v.%29.png"group-title="TURKİYE 📡",A HD 
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/6/6e/ATV_HD_%282011-.n.v.%29.png"group-title="TURKİYE 📡", ATV HD TR
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 
-#EXTINF: -1 tvg-id="24TV.tr" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="TURKİYE 📡", 24
+#EXTINF: -1 tvg-id="24TV.tr" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="TURKİYE 📡", tv24 tr
 https://tv.ensonhaber.com/tv24/tv24.m3u8
 
 #EXTINF: -1 tvg-id="24TV.tr" tvg-logo="https://i.postimg.cc/PqnxphCR/1000579931.png" group-title="TURKİYE 📡", 24 tv
 https://yt.dunyanin-yabancisi.workers.dev/YirmidortTV.m3u8
 
-#EXTINF: -1 tvg-id="360.tr" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="TURKİYE 📡", 360 
+#EXTINF: -1 tvg-id="360.tr" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="TURKİYE 📡", 360 tr
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 
 #EXTINF: -1 tvg-id="TV8.tr" tvg-name="TV8" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv8-tr.png" group-title="TURKİYE 📡", TV 8 HD
@@ -314,7 +314,7 @@ http://flussonic.izone.az:80/tv8int/mono.m3u8
 #EXTINF:-1 tvg-name="TV8 International" tvg-id="TV8International.tr" tvg-logo="https://i.ibb.co/ykSLX8Q/tv8-int.png" group-title="TURKİYE 📡",TV 8 INT
 http://185.32.44.154/tv8int/index.m3u8
 
-#EXTINF: -1 tvg-id="TV85.tr" tvg-name="TV8.5" tvg-logo="https://i.postimg.cc/pTPpPVfF/TV-8-5-TR-logo-v2.png" group-title="TURKİYE 📡", TV8.5
+#EXTINF: -1 tvg-id="TV85.tr" tvg-name="TV8.5" tvg-logo="https://i.postimg.cc/pTPpPVfF/TV-8-5-TR-logo-v2.png" group-title="TURKİYE 📡", TV 8.5
 http://105894.fly24.be:80/BurakKarakaya/pynW9rPDw1b/28
 
 #EXTINF: -1 tvg-logo="http://assets.tvcdn.net/60d7aaf4-817b-46be-bbab-68f8b30de8fb.png" group-title="TURKİYE 📡", BEYAZ TV
@@ -372,7 +372,7 @@ https://yt.dunyanin-yabancisi.workers.dev/haberglobal.m3u8
 
 http://str.yodacdn.net/haberglobal/playlist.m3u8
 
-#EXTINF:0 tvg-logo="https://yt3.ggpht.com/jSWgyqCsy8hQ9sIgccNhbUht_koPL8VYqZkirL7GLrj8QwOYBhkIkVEjq9OTEAM3mOlSIymwZw" group-title="TURKİYE 📡",H|G
+#EXTINF:0 tvg-logo="https://yt3.ggpht.com/jSWgyqCsy8hQ9sIgccNhbUht_koPL8VYqZkirL7GLrj8QwOYBhkIkVEjq9OTEAM3mOlSIymwZw" group-title="TURKİYE 📡",Haber|Global
 http://105894.fly24.be:80/BurakKarakaya/pynW9rPDw1b/40495
 
 #EXTINF: -1 tvg-id="HaberGlobal.tr" tvg-logo="https://i.postimg.cc/X70cRsbH/images.jpg" group-title="TURKİYE 📡", haber global
@@ -394,7 +394,7 @@ https://dogus.daioncdn.net/ntv/ntv.m3u8?app=7c4bb802-0c41-409e-8cd2-799984995694
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0N7yKbzF/ei-1792516067077-removebg-preview.png" group-title="TURKİYE 📡",NTV
 https://yt.dunyanin-yabancisi.workers.dev/NTV.m3u8
 
-#EXTINF: -1 tvg-id="TV100.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/0/0f/TV100_logo.png" group-title="TURKİYE 📡", TV 100
+#EXTINF: -1 tvg-id="TV100.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/0/0f/TV100_logo.png" group-title="TURKİYE 📡", TV100 tr
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 
 #EXTINF:-1  group-title="TURKİYE 📡"  tvg-id="tv100.com.tr" ,tv100
@@ -403,13 +403,13 @@ https://yt.dunyanin-yabancisi.workers.dev/tv100.m3u8
 #EXTINF: -1 tvg-id="TVNet.tr" tvg-logo="https://i.imgur.com/mQo8yWQ.png" group-title="TURKİYE 📡", tvnet
 https://yt.dunyanin-yabancisi.workers.dev/TVNET.m3u8
 
-#EXTINF: -1 tvg-id="TVNet.tr" tvg-logo="https://yt3.ggpht.com/WJm8IMexX9Atd0eOkmHFXagUieCC43mZO1B-TQAhBYm8iR4H5do0Go_kYWz_g-bSYxx6yXZPycI" group-title="TURKİYE 📡", TV net
+#EXTINF: -1 tvg-id="TVNet.tr" tvg-logo="https://yt3.ggpht.com/WJm8IMexX9Atd0eOkmHFXagUieCC43mZO1B-TQAhBYm8iR4H5do0Go_kYWz_g-bSYxx6yXZPycI" group-title="TURKİYE 📡", TVnet HD TR
 https://live.skystream.in/live/ccnet7082/index.m3u8
 
 #EXTINF: -1 tvg-id="AHaber.tr" tvg-name="A Haber" tvg-logo="http://assets.tvcdn.net/06e7abd9-0fbb-441f-af63-b895513d3aaa.png" group-title="TURKİYE 📡", A HABER
 https://yt.dunyanin-yabancisi.workers.dev/Ahaber.m3u8
 
-#EXTINF: -1 tvg-id="AHaber.tr" tvg-name="A Haber" tvg-logo="https://i.postimg.cc/3w1xmjnJ/ei-1791219477920-removebg-preview.png" group-title="TURKİYE 📡", A Haber
+#EXTINF: -1 tvg-id="AHaber.tr" tvg-name="A Haber" tvg-logo="https://i.postimg.cc/3w1xmjnJ/ei-1791219477920-removebg-preview.png" group-title="TURKİYE 📡", A Haber HD
 http://46.32.176.50/ahaber/index.m3u8
 
 #EXTINF: -1 tvg-id="TRTHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-haber-tr.png" group-title="TURKİYE 📡", TRT HABER
@@ -484,7 +484,7 @@ http://mfe02.cliptv.az/dash/DMAX_HDerre2468.ism/playlist.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Z1vHy41/tlc.png" group-title="TURKİYE 📡", TLC TR
 http://mfe02.cliptv.az/dash/TLC_HDerre2468.ism/playlist.mpd
 
-#EXTINF:0 user-agent="Firefox" tvg-id="DMAX" tvg-name="TR: DMAX FHD" tvg-logo="https://i.postimg.cc/VNZq37wg/DMAX-Logo-2016-svg.png" group-title="TURKİYE 📡",DMAX FHD
+#EXTINF:0 user-agent="Firefox" tvg-id="DMAX" tvg-name="TR: DMAX FHD" tvg-logo="https://i.postimg.cc/VNZq37wg/DMAX-Logo-2016-svg.png" group-title="TURKİYE 📡",DMAX
 https://cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8
 
 #EXTINF:-1  group-title="РОССИЯ 📡"  tvg-id="pervy-kanal-eu"  tvg-logo="https://i.imgur.com/RUSX0rX.png" , Первый канал 
