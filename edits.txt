@@ -9,4 +9,4 @@
 # TR | DMAX FHD | yenile |
 # TR | NOW | kilidle |
 # RU | NTV | sil |
-# [KANAL TAPILMADI] AZ | MTV | logo | https://i.postimg.cc/zGfz2vYK/1000580675.png
+AZ | MTV AZ| logo | https://i.postimg.cc/zGfz2vYK/1000580675.png
