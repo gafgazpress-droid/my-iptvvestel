@@ -412,7 +412,7 @@ https://live.skystream.in/live/ccnet7083/index.m3u8
 https://yt.dunyanin-yabancisi.workers.dev/Ahaber.m3u8
 
 #EXTINF: -1 tvg-id="AHaber.tr" tvg-name="A Haber" tvg-logo="https://i.postimg.cc/3w1xmjnJ/ei-1791219477920-removebg-preview.png" group-title="TURKİYE 📡", A Haber HD
-http://46.32.176.50/ahaber/index.m3u8
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 
 #EXTINF: -1 tvg-id="TRTHaber.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-haber-tr.png" group-title="TURKİYE 📡", TRT HABER
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
@@ -595,6 +595,7 @@ http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/D7w9h7Q/rt.png",Russia Today HD
 #EXTGRP:РОССИЯ 📡
 https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
+
 #LOCKED
 #EXTINF:-1  group-title="РОССИЯ 📡"  tvg-id="deutsche-welle-eu"  tvg-logo="https://iptvx.one/picons/deutsche-welle-eu.png" ,DW Russia HD
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
@@ -1008,7 +1009,7 @@ http://line.team-tv.link:80/jLKLjOvdU/beAi6ilBrs/2089
 https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 
 #EXTINF: -1 tvg-id="ASpor.tr" tvg-name="A Spor" tvg-logo="http://assets.tvcdn.net/14f4941c-00e7-4662-9a21-8203dc37b51a.png" group-title="FUTBOL ⚽", A Spor
-https://yt.dunyanin-yabancisi.workers.dev/htspor.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/ASpor.m3u8
 
 #EXTINF:-1 group-title="FUTBOL ⚽" tvg-logo="https://i.imgur.com/ZhkZzLf.png",a spor HD
 https://yt.dunyanin-yabancisi.workers.dev/htspor.m3u8
@@ -1085,7 +1086,7 @@ http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/228/index.m3u8
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/234/index.m3u8
 
 #EXTINF:-1 tvg-id="91" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00091.png" group-title="FUTBOL ⚽",Eurosport 1
-http://91.205.196.7:8000/play/a02v
+http://178.134.1.158:8081/eurosport/index.m3u8?token=tva.in.ua
 
 #EXTINF:-1 tvg-id="92" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00092.png" tvg-name="Eurosport 2" group-title="FUTBOL ⚽",Eurosport 2
 http://91.205.196.7:8000/play/a02w
@@ -1540,7 +1541,7 @@ http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/2407/index.m3u8
 
 #EXTINF:0,Матч! Футбол 1 HD
 #EXTGRP:МАТЧ!
-http://31.148.5.241/Match_Football_1_HD/index.m3u8
+http://91.205.196.7:8000/play/a030
 
 #EXTINF:0,Матч! Футбол 1 HD 50 orig
 #EXTGRP:МАТЧ!
