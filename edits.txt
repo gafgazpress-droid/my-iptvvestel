@@ -9,3 +9,4 @@
 # TR | DMAX FHD | yenile |
 # TR | NOW | kilidle |
 # RU | NTV | sil |
+AZ | MTV | logo | https://i.postimg.cc/zGfz2vYK/1000580675.png
