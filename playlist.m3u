@@ -113,7 +113,7 @@ https://str.yodacdn.net/atv/index.m3u8
 http://46.32.176.50/azadazerbaycan/index.m3u8
 
 #EXTINF: -1 tvg-logo="https://vipotv.com/wp-content/uploads/2024/05/xazar-izle-vipotv.png" group-title="AZERBAYCAN 📡", XƏZƏR TV
-http://str.yodacdn.net/xazartv/video.m3u8
+https://xezer.tvstream.az/hls/stream/index.m3u8
 
 #EXTINF: -1 tvg-id="7368" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a5/X%C9%99z%C9%99r_TV_%282023%29.png" group-title="AZERBAYCAN 📡", Xəzər TV HD 
 http://flussonic.izone.az:80/xezertv/mono.m3u8
@@ -255,7 +255,7 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=da2109ea-5dfe-4107-89ab-23
 https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
 
 #EXTINF:-1 group-title="TURKİYE 📡", kanal D
-http://46.32.176.50/kanald/index.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/kanald.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/THj0Jrg/eurod22.png"group-title="TURKİYE 📡",EURO D
 http://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
@@ -271,7 +271,7 @@ http://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8
 
 #EXTINF:0 tvg-id="Xstar-tv-hd-tr" tvg-name="Star TV HD TR" tvg-logo="https://ip-tv.dev/images/ico/star-tv-hd-tr.png" , Star TV Türk
 #EXTGRP:TURKİYE 📡
-https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8
+https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ac/Logo_Star_TV_ab_2002.svg/revision/latest?cb=20201003104711" group-title="TURKİYE 📡",STAR
 http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
@@ -283,7 +283,7 @@ http://mfe.cliptv.az/dash/ATV_Turk_HDufk050056_re.ism/playlist.mpd
 http://185.32.44.154/atvturk/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Csm_239-101_import_eef1b9d1cc.png/revision/latest?cb=20170823184203" group-title="TURKİYE 📡",ATV Türkiye 
-http://46.32.176.50/atvturk/index.m3u8
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 
@@ -294,7 +294,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 https://tv.ensonhaber.com/tv24/tv24.m3u8
 
 #EXTINF: -1 tvg-id="24TV.tr" tvg-logo="https://i.postimg.cc/PqnxphCR/1000579931.png" group-title="TURKİYE 📡", 24 tv
-https://ztnr.rtve.es/ztnr/6108696.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/YirmidortTV.m3u8
 
 #EXTINF: -1 tvg-id="360.tr" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="TURKİYE 📡", 360 
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
@@ -342,7 +342,7 @@ http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=540949&extens
 https://sozcutv-live.daioncdn.net/sozcutv/sozcutv.m3u8
 
 #EXTINF: -1 tvg-id="SozcuTV.tr" tvg-name="Sözcü TV" tvg-logo="https://i.postimg.cc/c4PgtT1s/IMG-bb566286-4f6c-4370-a6a1-3b8dcf2fe39f.png" group-title="TURKİYE 📡", Sözcü TV
-http://105894.fly24.be:80/BurakKarakaya/pynW9rPDw1b/144
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8
 
 #EXTINF: -1 tvg-id="SozcuTV.tr" tvg-name="Sözcü TV" tvg-logo="https://i.postimg.cc/XJqHZS6q/IMG-d9d9fe70-304a-42a4-9be6-690bb0708fa8.png" group-title="TURKİYE 📡", SozcuTV
 http://ru3.hls.gd/ch2485/mono.m3u8?token=gasanov.v2_LkE6UjQW2zOV0YBKN6HY8qfaoPYjMPd328RrSoBGLtyjRWEcDZLPQJNntuCeieN-w3cA-8sCSZVi
@@ -351,7 +351,7 @@ http://ru3.hls.gd/ch2485/mono.m3u8?token=gasanov.v2_LkE6UjQW2zOV0YBKN6HY8qfaoPYj
 http://85.117.61.84/cnnturk/index.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/tg4jqG03/id-Ngze-R95c-1792653960020.png" group-title="TURKİYE 📡",CNN Turk
-http://flussonic.izone.az:80/cnnturk/mono.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/cnnturk.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/Zn02NH82/In-Shot-20251214-115802475.png" group-title="TURKİYE 📡",KOZA TV
 https://yt.dunyanin-yabancisi.workers.dev/KozaTv.m3u8
@@ -368,7 +368,7 @@ http://erlyvideo.izone.az:80/haberglobal/mono.m3u8
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 
 #EXTINF: -1 tvg-id="HaberGlobal.tr" tvg-logo="https://i.postimg.cc/Vv46Hswq/mikrofon-logo-1-1-QENs.png" group-title="TURKİYE 📡", Haber Global
-https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/haberglobal.m3u8
 
 http://str.yodacdn.net/haberglobal/playlist.m3u8
 
@@ -386,28 +386,28 @@ https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-b
 https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 
 #EXTINF: -1 tvg-logo="https://i.postimg.cc/kgBWZJnw/763a19aedc3421beaaa579ebf5cf531a-icon.png" group-title="TURKİYE 📡", HABER TÜRK HD
-https://tv.ensonhaber.com/haberturk/haberturk.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/haberturktv.m3u8
 
 #EXTINF: -1 tvg-id="NTV.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b5/NTV_logo.png" group-title="TURKİYE 📡", NTV HD
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=7c4bb802-0c41-409e-8cd2-799984995694
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0N7yKbzF/ei-1792516067077-removebg-preview.png" group-title="TURKİYE 📡",NTV
-https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/NTV.m3u8
 
 #EXTINF: -1 tvg-id="TV100.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/0/0f/TV100_logo.png" group-title="TURKİYE 📡", TV 100
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 
 #EXTINF:-1  group-title="TURKİYE 📡"  tvg-id="tv100.com.tr" ,tv100
-https://tv.ensonhaber.com/tv100/tv100.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/tv100.m3u8
 
 #EXTINF: -1 tvg-id="TVNet.tr" tvg-logo="https://i.imgur.com/mQo8yWQ.png" group-title="TURKİYE 📡", tvnet
-https://unlimited1-us.dps.live/inet2/inet2.smil/playlist.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/TVNET.m3u8
 
 #EXTINF: -1 tvg-id="TVNet.tr" tvg-logo="https://yt3.ggpht.com/WJm8IMexX9Atd0eOkmHFXagUieCC43mZO1B-TQAhBYm8iR4H5do0Go_kYWz_g-bSYxx6yXZPycI" group-title="TURKİYE 📡", TV net
 https://live.skystream.in/live/ccnet7082/index.m3u8
 
 #EXTINF: -1 tvg-id="AHaber.tr" tvg-name="A Haber" tvg-logo="http://assets.tvcdn.net/06e7abd9-0fbb-441f-af63-b895513d3aaa.png" group-title="TURKİYE 📡", A HABER
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/Ahaber.m3u8
 
 #EXTINF: -1 tvg-id="AHaber.tr" tvg-name="A Haber" tvg-logo="https://i.postimg.cc/3w1xmjnJ/ei-1791219477920-removebg-preview.png" group-title="TURKİYE 📡", A Haber
 http://46.32.176.50/ahaber/index.m3u8
@@ -445,7 +445,7 @@ https://playtv4k.live/live/EVTELE/index.m3u8
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
 
 #EXTINF:-1 tvg-logo="https://dsmart-static-v2.ercdn.net/content/6/tJ/96832/Thumbnail.png?v=638536021018302048" group-title="TURKİYE 📡",CNBC-e
-https://raw.githubusercontent.com/tecotv2025/tecotv/refs/heads/main/playlist/CNBC_E.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/cnbce.m3u8
 
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 
@@ -595,7 +595,7 @@ http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/mono.ts.m3u8
 https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
 
 #EXTINF:-1  group-title="РОССИЯ 📡"  tvg-id="deutsche-welle-eu"  tvg-logo="https://iptvx.one/picons/deutsche-welle-eu.png" ,DW Russia HD
-https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
+https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
 
 #EXTINF: -1 tvg-id="RBKTV.ru" tvg-name="РБК" tvg-logo="http://stb.ru-tv.site/images/logo_chanel/RBK200.png" group-title="РОССИЯ 📡", РБК
 http://online.video.rbc.ru/online/rbctvhd.m3u8
@@ -1006,10 +1006,10 @@ http://line.team-tv.link:80/jLKLjOvdU/beAi6ilBrs/2089
 https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 
 #EXTINF: -1 tvg-id="ASpor.tr" tvg-name="A Spor" tvg-logo="http://assets.tvcdn.net/14f4941c-00e7-4662-9a21-8203dc37b51a.png" group-title="FUTBOL ⚽", A Spor
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/ASpor.m3u8
 
 #EXTINF:-1 group-title="FUTBOL ⚽" tvg-logo="https://i.imgur.com/ZhkZzLf.png",a spor HD
-http://46.32.176.50/aspor/index.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/htspor.m3u8
 
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 
@@ -1083,10 +1083,10 @@ http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/228/index.m3u8
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/234/index.m3u8
 
 #EXTINF:-1 tvg-id="91" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00091.png" group-title="FUTBOL ⚽",Eurosport 1
-http://31.148.5.241/Eurosport_1_HD/index.m3u8
+http://91.205.196.7:8000/play/a02v
 
 #EXTINF:-1 tvg-id="92" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00092.png" tvg-name="Eurosport 2" group-title="FUTBOL ⚽",Eurosport 2
-http://31.148.5.241/Eurosport_2_HD/index.m3u8
+http://91.205.196.7:8000/play/a02w
 
 #EXTINF:-1 xui-id="{XUI_ID}" tvg-id="beinsportshaber.tr" tvg-name="BEIN SPORTS HABER HD" tvg-logo="https://i.imgur.com/Ym0q2jI.png" group-title="FUTBOL ⚽",beIN SPORTS HABER HD
 http://105894.fly24.be:80/BurakKarakaya/pynW9rPDw1b/76
@@ -1910,7 +1910,7 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=da2109ea-5dfe-4107-89ab-23
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48854
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/THj0Jrg/eurod22.png"group-title="MIX 📡",EURO D
-http://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
+https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8
 
 #EXTINF:0 tvg-id="Xstar-tv-hd-tr" tvg-name="Star TV HD TR" tvg-logo="https://ip-tv.dev/images/ico/star-tv-hd-tr.png" , Star TV Turk
 #EXTGRP:MIX 📡
@@ -1952,7 +1952,7 @@ https://live-evg8.tv360.bitel.com.pe/bitel/nexSRT_TRA/playlist.m3u8
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48846
 
 #EXTINF:-1 group-title="MIX 📡", A HABER
-http://65.108.239.207/ahaber/index.m3u8
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p.m3u8
 
@@ -1996,7 +1996,7 @@ http://str.yodacdn.net/azertv/video.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/8cBDyLJJ/In-Shot-20250209-204416916.png",muz tv
 #EXTGRP:MIX 📡
-http://str.yodacdn.net/mtvaz/index.m3u8
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/c1Qrztms/In-Shot-20251103-071346014.png",space
 #EXTGRP:MIX 📡
@@ -2008,7 +2008,7 @@ http://str2.yodacdn.net/real/playlist.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/7YG1Fbst/D-nya-TV-2019-h-h.png", dünya
 #EXTGRP:MIX 📡
-https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/dunya-tv.m3u8
+http://88.212.7.14/live/duna_hun/index.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/cCPh2BsY/Kanal-S-2022.png",kanal s
 #EXTGRP:MIX 📡
@@ -2408,13 +2408,13 @@ http://46.32.176.50/aspor/index.m3u8
 http://46.32.176.50/trtspor/index.m3u8
 
 #EXTINF:-1 group-title="IZONE", TRT haber
-http://46.32.176.50/trthaber/index.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/trthaber.m3u8
 
 #EXTINF:-1 group-title="IZONE", CNN TÜRK
 http://46.32.176.50/cnnturk/index.m3u8
 
 #EXTINF:-1 group-title="IZONE", TRT belgesel
-http://46.32.176.50/trtbelgesel/index.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/tgrtbelgeseltv.m3u8
 
 #EXTINF:-1 group-title="IZONE", TRT 1
 http://46.32.176.50/trt1/index.m3u8
@@ -2423,7 +2423,7 @@ http://46.32.176.50/trt1/index.m3u8
 http://46.32.176.50/haberglobal/index.m3u8
 
 #EXTINF:-1 group-title="IZONE", AzTV 
-http://46.32.176.50/aztvp/index.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/atvturkiye.m3u8
 
 #EXTINF:-1 tvg-id="MTVLebanon.lb@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png" group-title="İNT 📡",MTV Lebanon
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
