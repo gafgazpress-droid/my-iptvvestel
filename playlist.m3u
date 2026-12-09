@@ -25,7 +25,7 @@ http://flussonic.izone.az:80/arb24/mono.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/ARB_24_logo2.png" group-title="AZERBAYCAN 📡",ARB 24 SD
 https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb-24.m3u8
 
-http://flussonic.izone.az:80/arb24/mono.m3u8
+http://178.134.1.158:8081/mosfilm/index.m3u8?token=tva.in.ua
 
 http://185.32.44.154/arb24/index.m3u8
 
@@ -283,7 +283,7 @@ http://mfe.cliptv.az/dash/ATV_Turk_HDufk050056_re.ism/playlist.mpd
 http://185.32.44.154/atvturk/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Csm_239-101_import_eef1b9d1cc.png/revision/latest?cb=20170823184203" group-title="TURKİYE 📡",ATV Türkiye 
-https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 
@@ -381,7 +381,7 @@ http://105894.fly24.be:80/BurakKarakaya/pynW9rPDw1b/40495
 http://105894.fly24.be:80/BurakKarakaya/pynW9rPDw1b/232359
 
 #EXTINF: -1 tvg-logo="https://i.imgur.com/6Tw3rUp.png" group-title="TURKİYE 📡", HABER TÜRK
-https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b
+https://yt.dunyanin-yabancisi.workers.dev/haberturktv.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/wdwm0fn/haberturk.png",HABER TURK
 #EXTGRP:TURKİYE 📡
@@ -1009,7 +1009,7 @@ http://line.team-tv.link:80/jLKLjOvdU/beAi6ilBrs/2089
 https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 
 #EXTINF: -1 tvg-id="ASpor.tr" tvg-name="A Spor" tvg-logo="http://assets.tvcdn.net/14f4941c-00e7-4662-9a21-8203dc37b51a.png" group-title="FUTBOL ⚽", A Spor
-https://yt.dunyanin-yabancisi.workers.dev/ASpor.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/htspor.m3u8
 
 #EXTINF:-1 group-title="FUTBOL ⚽" tvg-logo="https://i.imgur.com/ZhkZzLf.png",a spor HD
 https://yt.dunyanin-yabancisi.workers.dev/htspor.m3u8
@@ -2450,7 +2450,7 @@ http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551768
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 
 #EXTINF:-1 tvg-name="Star TV HD" tvg-logo="https://media.startv.com.tr/star-tv/images/android-icon-192x192.png" group-title="TR ☀️ BONUS",Star TV HD
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/StarTVResmi.m3u8
 
 #EXTINF:-1 tvg-name="TV8 FHD" tvg-logo="https://www.tv8.com.tr/assets/images/tv8-logo.png?v=20261121.04" group-title="TR ☀️ BONUS",TV8 FHD
 http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551771
