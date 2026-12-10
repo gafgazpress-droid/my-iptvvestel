@@ -57,7 +57,7 @@ https://az.cehennem.workers.dev/index.m3u8?ID=12
 #EXTINF: -1 tvg-id="aztv.az" tvg-logo="https://i.postimg.cc/vHnYpk4R/1000580685.png" group-title="AZERBAYCAN 📡", AZTV HD
 http://109.205.166.68/server124/aztv/index3.m3u8?st=AzGSZjk1DpXY1SLc1m4OvA&e=1676581573
 
-#EXTINF: -1 tvg-logo="https://i.postimg.cc/vHnYpk4R/1000580685.png" group-title="AZERBAYCAN 📡", AzTV FHD
+#EXTINF: -1 tvg-logo="https://i.postimg.cc/mkn2GrXY/Az-TV-(2019-h-h-)-(1).png" group-title="AZERBAYCAN 📡", AzTV FHD
 http://qvnpbz2k.rostelekom.xyz/iptv/PYNV3ND2WZ7YHR/966/index.m3u
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/NfchFRvz/Aztv.png" group-title="AZERBAYCAN 📡",AzTV HD AZ
