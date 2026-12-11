@@ -1900,12 +1900,12 @@ https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 http://65.108.239.207:80/cnn/index.m3u8
 
 #EXTINF: -1 tvg-id="NTV.tr" tvg-logo="https://i.ibb.co/9c7MvWX/ntv.png" group-title="MIX 📡", NTV
-https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
+https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
 
 http://dygvideo.dygdigital.com/live/hls/puhuntvdai?m3u8
 
 #EXTINF:-1 group-title="MIX 📡",24 TV
-https://ztnr.rtve.es/ztnr/6108704.m3u8
+https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
 
 #EXTINF: -1 tvg-id="KanalD.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/1/1c/KANALD_HD.png" group-title="MIX 📡", KANAL D FHD 
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=da2109ea-5dfe-4107-89ab-23593336ed61
@@ -1930,7 +1930,7 @@ https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
 https://tv-trt1-esdai.medya.trt.com.tr/master.m3u8
 
 #EXTINF:-1 tvg-id="ANews.tr" tvg-logo="https://i.imgur.com/6tWCzTp.png" group-title="MIX 📡",A News
-http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48931
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6f/A-para-tr.png/revision/latest?cb=20220108102409"group-title="MIX 📡",A Para
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48932

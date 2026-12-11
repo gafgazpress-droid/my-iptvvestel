@@ -11,6 +11,6 @@
 # RU | NTV | sil |
 # [İCRA EDİLDİ] AZ | MTV AZ| logo | https://i.postimg.cc/zGfz2vYK/1000580675.png
 # [İCRA EDİLDİ] AZ | AzTV FHD | logo | https://i.postimg.cc/vHnYpk4R/1000580685.png
-QRUP:MIX | * | yenile |
+# [İCRA EDİLDİ (76 kanal)] QRUP:MIX | * | yenile |
 
 
