@@ -1272,7 +1272,7 @@ http://79.127.238.228:14093
 https://pubads.g.doubleclick.net/ssai/event/OQfdjUhHSDSlb1fJVzehsQ/master.m3u8
 
 #EXTINF:-1 tvg-id="ERTNews.gr@HD" tvg-logo="https://i.postimg.cc/mgyMDSV2/IMG-d728c6d5-a5ff-4a21-9e9b-73e28c265a90.png" group-title="NEWS 📡",ERT News HD
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
+https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
 
 #EXTINF: -1 tvg-id="one:2327" tvg-name="one:2327" tvg-logo="https://graph.facebook.com/abcnews.au/picture?width=200&height=200" group-title="NEWS 📡", ABC NEWS 
 https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
@@ -1875,7 +1875,7 @@ http://hls127.freeott.top:8080/Bolt/mono.m3u8
 http://178.134.1.158:8081/BRIDGE/index.m3u8
 
 #EXTINF: -1 tvg-id="TRT1.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/TRT_eski_logo_%281990-2001%29.png" group-title="MIX 📡", TRT1 SD 
-https://tv-trt1.medya.trt.com.tr/master_1080.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/trt1.m3u8
 
 #EXTINF:-1 group-title="MIX 📡" audio-track="rus",TRT Avaz
 http://line.team-tv.link:80/jLKLjOvdU/beAi6ilBrs/2059
