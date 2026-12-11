@@ -1398,7 +1398,7 @@ http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48953
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=197433&extension=ts&play_token=KlYOAvroqa
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/Pf41V1rt/In-Shot-20260127-124426100.png" group-title="DOCUMENTARY 🌍",NATIONAL GEOGRAPHIC WILD
-http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=197432&extension=ts&play_token=x8S1oAeTPT
+http://88.212.7.14/live/ngw_hun/index.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/MGvKwdD2/In-Shot-20260427-110048956.png" group-title="DOCUMENTARY 🌍",BEIN IZ
 http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/49427
@@ -1887,6 +1887,7 @@ http://str.yodacdn.net/haberglobal/playlist.m3u8
 
 #EXTINF: -1 tvg-id="HaberGlobal.tr" tvg-logo="https://i.ibb.co/k58p7P2/hglobal.png" group-title="MIX 📡", haber global
 http://line.team-tv.link:80/jLKLjOvdU/beAi6ilBrs/2030
+
 #LOCKED
 #EXTINF:-1  group-title="MIX 📡"  tvg-id="tv100.com.tr" ,tv100
 https://tv.ensonhaber.com/tv100/tv100.m3u8
