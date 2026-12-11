@@ -54,7 +54,7 @@ https://rtmp.baku.tv/hls/bakutv.m3u8
 #EXTGRP:AZERBAYCAN 📡
 https://az.cehennem.workers.dev/index.m3u8?ID=12
 
-#EXTINF: -1 tvg-id="aztv.az" tvg-logo="https://i.postimg.cc/vHnYpk4R/1000580685.png" group-title="AZERBAYCAN 📡", AZTV HD
+#EXTINF: -1 tvg-id="aztv.az" tvg-logo="https://i.postimg.cc/vHnYpk4R/1000580685.png" group-title="AZERBAYCAN 📡", AZTV1 HD
 http://109.205.166.68/server124/aztv/index3.m3u8?st=AzGSZjk1DpXY1SLc1m4OvA&e=1676581573
 
 #EXTINF: -1 tvg-logo="https://i.postimg.cc/mkn2GrXY/Az-TV-(2019-h-h-)-(1).png" group-title="AZERBAYCAN 📡", AzTV FHD
@@ -1887,9 +1887,9 @@ http://str.yodacdn.net/haberglobal/playlist.m3u8
 
 #EXTINF: -1 tvg-id="HaberGlobal.tr" tvg-logo="https://i.ibb.co/k58p7P2/hglobal.png" group-title="MIX 📡", haber global
 http://line.team-tv.link:80/jLKLjOvdU/beAi6ilBrs/2030
-
-#EXTINF:-1  group-title="MIX ??"  tvg-id="tv100.com.tr" ,tv100
-https://5c46fa289c89f.streamlock.net/pub1live/mystream/playlist.m3u8
+#LOCKED
+#EXTINF:-1  group-title="MIX 📡"  tvg-id="tv100.com.tr" ,tv100
+https://tv.ensonhaber.com/tv100/tv100.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/wdwm0fn/haberturk.png",HABER TURK
 #EXTGRP:MIX 📡
