@@ -470,7 +470,7 @@ https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 http://185.32.44.154/trtavaz/index.m3u8
 
 #EXTINF: -1 tvg-id="TRTTurk.tr" tvg-logo="https://i.postimg.cc/c1m5xDSg/TRT-T-rk-logo-svg.png" group-title="TURKİYE 📡", TRT TÜRK 
-http://apx-me.com:8880/live:persian_share/Hs6guU9ziF/48842
+https://tv-trtturk.medya.trt.com.tr/master.m3u8
 
 https://tv-trtturk.medya.trt.com.tr/master_720.m3u8
 
@@ -1009,7 +1009,7 @@ http://line.team-tv.link:80/jLKLjOvdU/beAi6ilBrs/2089
 https://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 
 #EXTINF: -1 tvg-id="ASpor.tr" tvg-name="A Spor" tvg-logo="http://assets.tvcdn.net/14f4941c-00e7-4662-9a21-8203dc37b51a.png" group-title="FUTBOL ⚽", A Spor
-https://yt.dunyanin-yabancisi.workers.dev/htspor.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/ASpor.m3u8
 
 #EXTINF:-1 group-title="FUTBOL ⚽" tvg-logo="https://i.imgur.com/ZhkZzLf.png",a spor HD
 https://yt.dunyanin-yabancisi.workers.dev/htspor.m3u8
