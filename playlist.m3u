@@ -2474,3 +2474,66 @@ http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551789
 #EXTINF:-1 tvg-name="NTV HD" tvg-logo="https://images.ntv.com.tr/images/apple-touch-icon.png" group-title="TR ☀️ BONUS",NTV HD
 https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="kozatv" tvg-name="KOZA Televizyonu" tvg-logo="https://yt3.ggpht.com/ZiU_-Qcty7wQO-G7ioLBPznns37OkqDmPQcRBqkkjdv4x94VKH_UgZurI4NZ998NMIsF4U-gBQ=s68-c-k-c0x00ffffff-no-rj" group-title="TV",KOZA Televizyonu
+https://yt.dunyanin-yabancisi.workers.dev/KozaTv.m3u8
+#EXTINF:-1 tvg-id="cnnturk" tvg-name="CNN TÜRK" tvg-logo="https://yt3.ggpht.com/H6Fh64z_Vb9AYevqCPwgeyRAyd4mye6fqU2HN5Jj1RWtrtK5lbU3B2Nkxc_nJfpN_WpI5_flfBk=s68-c-k-c0x00ffffff-no-rj" group-title="TV",CNN TÜRK
+https://yt.dunyanin-yabancisi.workers.dev/cnnturk.m3u8
+#EXTINF:-1 tvg-id="trthaber" tvg-name="TRT Haber" tvg-logo="https://yt3.ggpht.com/X-b7tJvjfBMDHCAafwyNV89qJ_FlzlXChymSisVsncnPpgOLLHknR6n1wtm8huk0SJz3KhNRTQ=s68-c-k-c0x00ffffff-no-rj" group-title="TV",TRT Haber
+https://yt.dunyanin-yabancisi.workers.dev/trthaber.m3u8
+#EXTINF:-1 tvg-id="ahaber" tvg-name="A Haber" tvg-logo="https://yt3.ggpht.com/iGfNwuCajXhAmxigBNcV9l5lB30dhtq7KcMsabzVB-9op67lUHGBa-CfMQKlJ94oC_9gc3Ti2A=s68-c-k-c0x00ffffff-no-rj" group-title="TV",A Haber
+https://yt.dunyanin-yabancisi.workers.dev/Ahaber.m3u8
+#EXTINF:-1 tvg-id="startvresmi" tvg-name="STAR TV" tvg-logo="https://yt3.ggpht.com/RZMwSCEwuSYV3R0X10cizuB4Pf_FOPPJrI-JnKytQoAe6gdScle1iWxj-5ApcILVT2hFZmCa0w=s68-c-k-c0x00ffffff-no-rj" group-title="TV",STAR TV
+https://yt.dunyanin-yabancisi.workers.dev/StarTVResmi.m3u8
+#EXTINF:-1 tvg-id="ntv" tvg-name="NTV" tvg-logo="https://yt3.ggpht.com/wwJNZ3QBI5ojqIlQvsInUIwIuSQH-lhQaqv_-WR7gYvEqa6WNEfpdiTls8z30QIxQMFbTBUQ0Q=s68-c-k-c0x00ffffff-no-rj" group-title="TV",NTV
+https://yt.dunyanin-yabancisi.workers.dev/NTV.m3u8
+#EXTINF:-1 tvg-id="showtv" tvg-name="Show TV" tvg-logo="https://yt3.ggpht.com/cLKgkpYAa2ebb0i0r0tRIrEwsytAyj9NEq6al0OQuhVh4QoVuClFzF1ODvSigcOpiXCyuo15Ew=s68-c-k-c0x00ffffff-no-rj" group-title="TV",Show TV
+https://yt.dunyanin-yabancisi.workers.dev/showtv.m3u8
+#EXTINF:-1 tvg-id="kanald" tvg-name="KanalD" tvg-logo="https://yt3.ggpht.com/PzOJKJhVUhYaGIpB79ya1FZaWNSlXGCG1ZXKd_q-yOh_8JbGT-dRiVWPz11UJEKpGFd49YhGjG8=s68-c-k-c0x00ffffff-no-rj" group-title="TV",KanalD
+https://yt.dunyanin-yabancisi.workers.dev/kanald.m3u8
+#EXTINF:-1 tvg-id="haberglobal" tvg-name="Haber Global" tvg-logo="https://yt3.ggpht.com/jSWgyqCsy8hQ9sIgccNhbUht_koPL8VYqZkirL7GLrj8QwOYBhkIkVEjq9OTEAM3mOlSIymwZw=s68-c-k-c0x00ffffff-no-rj" group-title="TV",Haber Global
+https://yt.dunyanin-yabancisi.workers.dev/haberglobal.m3u8
+#EXTINF:-1 tvg-id="tv100" tvg-name="TV100" tvg-logo="https://yt3.ggpht.com/WXUY70sBchgInLUF54mdesskQBEiBZVi6Pxg96vgd7hg5NjvWx9K9E7ezbwmP4IhH5M6gj9h_JU=s68-c-k-c0x00ffffff-no-rj" group-title="TV",TV100
+https://yt.dunyanin-yabancisi.workers.dev/tv100.m3u8
+#EXTINF:-1 tvg-id="atvturkiye" tvg-name="atv" tvg-logo="https://yt3.ggpht.com/rGaatci_rjFWnwKiycOnIolZYkXz8SeTNVMz4G_45i_flLh_toDIBKT6ctxlDH8b7vqW4Cc_-XY=s68-c-k-c0x00ffffff-no-rj" group-title="TV",atv
+https://yt.dunyanin-yabancisi.workers.dev/atvturkiye.m3u8
+#EXTINF:-1 tvg-id="sozcutelevizyonu" tvg-name="SÖZCÜ Televizyonu" tvg-logo="https://yt3.ggpht.com/_HznzWrS2cMaKa8Jp_uZhzWt7-25ijH7pZlXq45D9vapjDu5DRsh9uu0vfa2NH2Iayw5yxhaDQ=s68-c-k-c0x00ffffff-no-rj" group-title="TV",SÖZCÜ Televizyonu
+https://yt.dunyanin-yabancisi.workers.dev/Sozcutelevizyonu.m3u8
+#EXTINF:-1 tvg-id="aspor" tvg-name="A Spor" tvg-logo="https://yt3.ggpht.com/zgTtu7v81OZRBTXxhyFQGYPXruHdH1JjM9Fpmev3KYPuSgXYQ8ixoZLUntwWJ_fsCyBb4RJW=s68-c-k-c0x00ffffff-no-rj" group-title="TV",A Spor
+https://yt.dunyanin-yabancisi.workers.dev/ASpor.m3u8
+#EXTINF:-1 tvg-id="krtcanli" tvg-name="KRT TV" tvg-logo="https://yt3.ggpht.com/dYoG8DPJZCRH7O2XDum8b9tYyEP_sW-WCf0Hkmun22GfNiZARaKWZ5AaVwZ1MnR0A0LFQGqkZA=s68-c-k-c0x00ffffff-no-rj" group-title="TV",KRT TV
+https://yt.dunyanin-yabancisi.workers.dev/krtcanli.m3u8
+#EXTINF:-1 tvg-id="haberturktv" tvg-name="Habertürk TV" tvg-logo="https://yt3.ggpht.com/SqaSrx9HvlbnpXqfrsyqJOpL3uHHi3GQ3htT3gPdP3S8yebiy4iVPrZ4Ai1wQnNoHv7aUBLIeEE=s68-c-k-c0x00ffffff-no-rj" group-title="TV",Habertürk TV
+https://yt.dunyanin-yabancisi.workers.dev/haberturktv.m3u8
+#EXTINF:-1 tvg-id="tgrthaber" tvg-name="TGRT Haber TV" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_mLAxlfYMg4fHPVZA80ly_sjryTgQGUDe-TeH4-j3zrkw=s68-c-k-c0x00ffffff-no-rj" group-title="TV",TGRT Haber TV
+https://yt.dunyanin-yabancisi.workers.dev/tgrthaber.m3u8
+#EXTINF:-1 tvg-id="bloomberght" tvg-name="BloombergHT" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_kYr_pJ26fMpoQPKgJEACBiddx9WO4CV4akUE8yBzhrHMg=s68-c-k-c0x00ffffff-no-rj" group-title="TV",BloombergHT
+https://yt.dunyanin-yabancisi.workers.dev/bloomberght.m3u8
+#EXTINF:-1 tvg-id="tvnet" tvg-name="TVNET" tvg-logo="https://yt3.ggpht.com/WJm8IMexX9Atd0eOkmHFXagUieCC43mZO1B-TQAhBYm8iR4H5do0Go_kYWz_g-bSYxx6yXZPycI=s68-c-k-c0x00ffffff-no-rj" group-title="TV",TVNET
+https://yt.dunyanin-yabancisi.workers.dev/TVNET.m3u8
+#EXTINF:-1 tvg-id="ilketvhaber" tvg-name="İlke TV" tvg-logo="https://yt3.ggpht.com/cqvCKfj6muN4mbBdk4LkQeWzr7xau-Tl4tR7Q0168xxH5jfGY0paL-N0MyKcDORoZ9F5xRT9Uw=s68-c-k-c0x00ffffff-no-rj" group-title="TV",İlke TV
+https://yt.dunyanin-yabancisi.workers.dev/ilkeTvHaber.m3u8
+#EXTINF:-1 tvg-id="yirmidorttv" tvg-name="24 TV" tvg-logo="https://yt3.ggpht.com/gWxG3v8R74BMB5GWgX0v9HoFKmKLtTl533CgLfoHcRfRXQPTTcAYgvrnplkwqOmq4GZnmOLkbw=s68-c-k-c0x00ffffff-no-rj" group-title="TV",24 TV
+https://yt.dunyanin-yabancisi.workers.dev/YirmidortTV.m3u8
+#EXTINF:-1 tvg-id="uceaw_kmpvjxtc50vulykoqa" tvg-name="Kral Müzik" tvg-logo="https://yt3.ggpht.com/VdVVUwzexITWPML3mfsUl7O2zUGa_f5gSuk6Gu5DNHVwzIlz99EnjNgO41Ay33_ovq48pQ5-0hA=s68-c-k-c0x00ffffff-no-rj" group-title="TV",Kral Müzik
+https://yt.dunyanin-yabancisi.workers.dev/UCEAW_kmPVjxTC50vuLyKOQA.m3u8
+#EXTINF:-1 tvg-id="ulketv" tvg-name="ÜLKE TV" tvg-logo="https://yt3.ggpht.com/PU7e5TS6A8xnGNoOEdyCLz1GQAPJopPZN9_fZmftBx8x4Tn-oEcgdL9FI3GH_uAGKAqJSb8m=s68-c-k-c0x00ffffff-no-rj" group-title="TV",ÜLKE TV
+https://yt.dunyanin-yabancisi.workers.dev/ulketv.m3u8
+#EXTINF:-1 tvg-id="htspor" tvg-name="HT Spor" tvg-logo="https://yt3.ggpht.com/qm8gakzNZozT-LY8xbyAg3bZGAjMsiT4p9gD06mMLwl4rI4564dJp57uv4fVtyll3onIdeSFRHo=s68-c-k-c0x00ffffff-no-rj" group-title="TV",HT Spor
+https://yt.dunyanin-yabancisi.workers.dev/htspor.m3u8
+#EXTINF:-1 tvg-id="cnbce" tvg-name="CNBC-e" tvg-logo="https://yt3.ggpht.com/P0jy3MGfkfshxuWzmVaGgrl9ZeuuHCYzSbH3vxvYwxUmWuJZ_nGkuu2RVcbab6yQFe8In0EIZw=s68-c-k-c0x00ffffff-no-rj" group-title="TV",CNBC-e
+https://yt.dunyanin-yabancisi.workers.dev/cnbce.m3u8
+#EXTINF:-1 tvg-id="flashtvmedya" tvg-name="Flash TV Medya" tvg-logo="https://yt3.ggpht.com/3yEXb92IXOetI-LJdjDFnKEGseHu16PyrL_17ZMRV9-kgtdHpKLlDcCEYq5DR_xKasUmrxVaHw=s68-c-k-c0x00ffffff-no-rj" group-title="TV",Flash TV Medya
+https://yt.dunyanin-yabancisi.workers.dev/FlashTVMedya.m3u8
+#EXTINF:-1 tvg-id="apara" tvg-name="A Para" tvg-logo="https://yt3.ggpht.com/kVN8qF1qB-cXhjjKrwdWJ3IGOdZAy_nXBCtBEHu7xs2Wsqu_0nWyKX1hIBPxuGC9HkCPsAR6=s68-c-k-c0x00ffffff-no-rj" group-title="TV",A Para
+https://yt.dunyanin-yabancisi.workers.dev/apara.m3u8
+#EXTINF:-1 tvg-id="medyascope_tv" tvg-name="Medyascope TV" tvg-logo="https://yt3.ggpht.com/xPEBpTKmuAv1HwL675CVDWduZoZNe8sa5hIipeIPKKdaV9FI-bB5r7j2qh6-hSj6mZWLWujSspc=s68-c-k-c0x00ffffff-no-rj" group-title="TV",Medyascope TV
+https://yt.dunyanin-yabancisi.workers.dev/medyascope_tv.m3u8
+#EXTINF:-1 tvg-id="t24" tvg-name="T24" tvg-logo="https://yt3.ggpht.com/LW8QLS6R6qI59OlFf1hMx5Dg4k3Yb0UCCWkU0_J6tX2gLGIG0KhtBpGYmr_AdFH3VnhaVuaJSGk=s68-c-k-c0x00ffffff-no-rj" group-title="TV",T24
+https://yt.dunyanin-yabancisi.workers.dev/T24.m3u8
+#EXTINF:-1 tvg-id="dmaxturkiye" tvg-name="DMAX Turkiye" tvg-logo="https://yt3.ggpht.com/7caGBnut6H9aFvL71oqhRbMEy1sE0VIO3oOvuhONRRdQKNzjNqjLW3ySJr-8NR1dnjKcNI62_g=s68-c-k-c0x00ffffff-no-rj" group-title="TV",DMAX Turkiye
+https://yt.dunyanin-yabancisi.workers.dev/DMAXTurkiye.m3u8
+#EXTINF:-1 tvg-id="apara" tvg-name="A Para" tvg-logo="https://yt3.ggpht.com/kVN8qF1qB-cXhjjKrwdWJ3IGOdZAy_nXBCtBEHu7xs2Wsqu_0nWyKX1hIBPxuGC9HkCPsAR6=s68-c-k-c0x00ffffff-no-rj" group-title="TV",A Para
+https://yt.dunyanin-yabancisi.workers.dev/apara.m3u8
+
+#EXTINF:-1 tvg-id="skynews" tvg-name="Sky News" tvg-logo="https://yt3.ggpht.com/dGnkztdrLtXRlzkdqReeL-NES2761xxmNVcJhGKqFpR0vQBoP9XaxnXF95FDpwrjyFr2iJvV8Es=s68-c-k-c0x00ffffff-no-rj" group-title="TV",Sky News
+https://yt.dunyanin-yabancisi.workers.dev/SkyNews.m3u8
