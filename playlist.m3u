@@ -1272,7 +1272,7 @@ http://79.127.238.228:14093
 https://pubads.g.doubleclick.net/ssai/event/OQfdjUhHSDSlb1fJVzehsQ/master.m3u8
 
 #EXTINF:-1 tvg-id="ERTNews.gr@HD" tvg-logo="https://i.postimg.cc/mgyMDSV2/IMG-d728c6d5-a5ff-4a21-9e9b-73e28c265a90.png" group-title="NEWS 📡",ERT News HD
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
+https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
 
 #EXTINF: -1 tvg-id="one:2327" tvg-name="one:2327" tvg-logo="https://graph.facebook.com/abcnews.au/picture?width=200&height=200" group-title="NEWS 📡", ABC NEWS 
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
@@ -2474,7 +2474,6 @@ http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551789
 #EXTINF:-1 tvg-name="NTV HD" tvg-logo="https://images.ntv.com.tr/images/apple-touch-icon.png" group-title="TR ☀️ BONUS",NTV HD
 https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 
-
 #EXTINF:-1 tvg-id="medyascope_tv" tvg-name="Medyascope TV" tvg-logo="https://yt3.ggpht.com/xPEBpTKmuAv1HwL675CVDWduZoZNe8sa5hIipeIPKKdaV9FI-bB5r7j2qh6-hSj6mZWLWujSspc=s68-c-k-c0x00ffffff-no-rj" group-title="TV",Medyascope TV
 https://yt.dunyanin-yabancisi.workers.dev/medyascope_tv.m3u8
 
@@ -2490,306 +2489,456 @@ https://yt.dunyanin-yabancisi.workers.dev/apara.m3u8
 #EXTINF:-1 tvg-id="skynews" tvg-name="Sky News" tvg-logo="https://yt3.ggpht.com/dGnkztdrLtXRlzkdqReeL-NES2761xxmNVcJhGKqFpR0vQBoP9XaxnXF95FDpwrjyFr2iJvV8Es=s68-c-k-c0x00ffffff-no-rj" group-title="TV",Sky News
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 
-
 #EXTINF:-1 group-title="TV",TRT1 HD
 http://193.235.65.225:9985/stream/channelid/30302340?profile=pass
+
 #EXTINF:-1 group-title="TV",AS
 http://193.235.65.225:9985/stream/channelid/497663974?profile=pass
+
 #EXTINF:-1 group-title="TV",BI KANAL
 http://193.235.65.225:9985/stream/channelid/321034303?profile=pass
+
 #EXTINF:-1 group-title="TV",CAY TV
 http://193.235.65.225:9985/stream/channelid/421182285?profile=pass
+
 #EXTINF:-1 group-title="TV",CEM
 http://193.235.65.225:9985/stream/channelid/1375141812?profile=pass
+
 #EXTINF:-1 group-title="TV",TYT TURK
 http://193.235.65.225:9985/stream/channelid/1382523178?profile=pass
+
 #EXTINF:-1 group-title="TV",WITNESS EYE
 http://193.235.65.225:9985/stream/channelid/373932332?profile=pass
+
 #EXTINF:-1 group-title="TV",BLOOMBERGHT HD
 http://193.235.65.225:9985/stream/channelid/1617705684?profile=pass
+
 #EXTINF:-1 group-title="TV",HT SPOR HD
 http://193.235.65.225:9985/stream/channelid/280935547?profile=pass
+
 #EXTINF:-1 group-title="TV",KANAL 1 HD
 http://193.235.65.225:9985/stream/channelid/1999067270?profile=pass
+
 #EXTINF:-1 group-title="TV",SHOW TURK HD
 http://193.235.65.225:9985/stream/channelid/1260037967?profile=pass
+
 #EXTINF:-1 group-title="TV",D anadolu
 http://193.235.65.225:9985/stream/channelid/901658164?profile=pass
+
 #EXTINF:-1 group-title="TV",HABER GLOBAL HD
 http://193.235.65.225:9985/stream/channelid/997208127?profile=pass
+
 #EXTINF:-1 group-title="TV",BRT 3
 http://193.235.65.225:9985/stream/channelid/90320431?profile=pass
+
 #EXTINF:-1 group-title="TV",AGRO TV
 http://193.235.65.225:9985/stream/channelid/488467116?profile=pass
+
 #EXTINF:-1 group-title="TV",EKOL TV HD
 http://193.235.65.225:9985/stream/channelid/1928873174?profile=pass
+
 #EXTINF:-1 group-title="TV",DIYANET TV HD
-http://193.235.65.225:9985/stream/channelid/1301612463?profile=pass
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
+
 #EXTINF:-1 group-title="TV",TGRT BELGESEL HD
 http://193.235.65.225:9985/stream/channelid/1007330064?profile=pass
+
 #EXTINF:-1 group-title="TV",FM TV
-http://193.235.65.225:9985/stream/channelid/190500137?profile=pass
+https://operativmm.az/tvs/az/stream9/index.m3u8
+
 #EXTINF:-1 group-title="TV",GUNEYDOGU TV
 http://193.235.65.225:9985/stream/channelid/497989455?profile=pass
+
 #EXTINF:-1 group-title="TV",HRT TV
 http://193.235.65.225:9985/stream/channelid/2047085210?profile=pass
+
 #EXTINF:-1 group-title="TV",K KARDELEN TV
 http://193.235.65.225:9985/stream/channelid/1695837444?profile=pass
+
 #EXTINF:-1 group-title="TV",KADIRGA TV
 http://193.235.65.225:9985/stream/channelid/1542076616?profile=pass
+
 #EXTINF:-1 group-title="TV",KANAL 23
 http://193.235.65.225:9985/stream/channelid/681959807?profile=pass
+
 #EXTINF:-1 group-title="TV",KANAL 58
 http://193.235.65.225:9985/stream/channelid/533670857?profile=pass
+
 #EXTINF:-1 group-title="TV",SAT7TURK
 http://193.235.65.225:9985/stream/channelid/472042265?profile=pass
+
 #EXTINF:-1 group-title="TV",TV 41
 http://193.235.65.225:9985/stream/channelid/1011930429?profile=pass
+
 #EXTINF:-1 group-title="TV",TV3
 http://193.235.65.225:9985/stream/channelid/64925046?profile=pass
+
 #EXTINF:-1 group-title="TV",VAN65
 http://193.235.65.225:9985/stream/channelid/1624837600?profile=pass
+
 #EXTINF:-1 group-title="TV",GZT HD
 http://193.235.65.225:9985/stream/channelid/338043668?profile=pass
+
 #EXTINF:-1 group-title="TV",MELTEM TV
 http://193.235.65.225:9985/stream/channelid/1165725775?profile=pass
+
 #EXTINF:-1 group-title="TV",TV 100 HD
 http://193.235.65.225:9985/stream/channelid/2134985437?profile=pass
+
 #EXTINF:-1 group-title="TV",TV 5
 http://193.235.65.225:9985/stream/channelid/1066531531?profile=pass
+
 #EXTINF:-1 group-title="TV",TVNET HD
 http://193.235.65.225:9985/stream/channelid/632169331?profile=pass
+
 #EXTINF:-1 group-title="TV",YILDIZ EN TV HD
 http://193.235.65.225:9985/stream/channelid/2052679255?profile=pass
+
 #EXTINF:-1 group-title="TV",A HABER
 http://193.235.65.225:9985/stream/channelid/182549873?profile=pass
+
 #EXTINF:-1 group-title="TV",A NEWS
 http://193.235.65.225:9985/stream/channelid/1183966058?profile=pass
+
 #EXTINF:-1 group-title="TV",atv avrupa
 http://193.235.65.225:9985/stream/channelid/1179032316?profile=pass
+
 #EXTINF:-1 group-title="TV",AKIT TV HD
 http://193.235.65.225:9985/stream/channelid/1904965082?profile=pass
+
 #EXTINF:-1 group-title="TV",BENG⅛ T⅛RK HD
 http://193.235.65.225:9985/stream/channelid/2048760716?profile=pass
+
 #EXTINF:-1 group-title="TV",BEYAZ TV HD
 http://193.235.65.225:9985/stream/channelid/1444326899?profile=pass
+
 #EXTINF:-1 group-title="TV",BIR TV
 http://193.235.65.225:9985/stream/channelid/1108116296?profile=pass
+
 #EXTINF:-1 group-title="TV",FREEDOM
 http://193.235.65.225:9985/stream/channelid/537404600?profile=pass
+
 #EXTINF:-1 group-title="TV",KANAL 3 HD
 http://193.235.65.225:9985/stream/channelid/1115577229?profile=pass
+
 #EXTINF:-1 group-title="TV",KANAL 32
 http://193.235.65.225:9985/stream/channelid/1563690228?profile=pass
+
 #EXTINF:-1 group-title="TV",KON TV
 http://193.235.65.225:9985/stream/channelid/1261827984?profile=pass
+
 #EXTINF:-1 group-title="TV",KOY TV
 http://193.235.65.225:9985/stream/channelid/58141546?profile=pass
+
 #EXTINF:-1 group-title="TV",KRT TV HD
 http://193.235.65.225:9985/stream/channelid/1808805075?profile=pass
+
 #EXTINF:-1 group-title="TV",ORDU ALTAS TV
 http://193.235.65.225:9985/stream/channelid/667735111?profile=pass
+
 #EXTINF:-1 group-title="TV",TMB TV
 http://193.235.65.225:9985/stream/channelid/1053390888?profile=pass
+
 #EXTINF:-1 group-title="TV",TV 1
 http://193.235.65.225:9985/stream/channelid/626475883?profile=pass
+
 #EXTINF:-1 group-title="TV",TV 264
 http://193.235.65.225:9985/stream/channelid/1606297211?profile=pass
+
 #EXTINF:-1 group-title="TV",TV 52
 http://193.235.65.225:9985/stream/channelid/764389588?profile=pass
+
 #EXTINF:-1 group-title="TV",TV42
 http://193.235.65.225:9985/stream/channelid/1549146141?profile=pass
+
 #EXTINF:-1 group-title="TV",24 HD
 http://193.235.65.225:9985/stream/channelid/2043262214?profile=pass
+
 #EXTINF:-1 group-title="TV",ZAROK TV
 http://193.235.65.225:9985/stream/channelid/1861686209?profile=pass
+
 #EXTINF:-1 group-title="TV",TRT BELGESEL HD
 http://193.235.65.225:9985/stream/channelid/1699908415?profile=pass
+
 #EXTINF:-1 group-title="TV",TRT COCUK HD
 http://193.235.65.225:9985/stream/channelid/1852388983?profile=pass
+
 #EXTINF:-1 group-title="TV",TRT TURK HD
 http://193.235.65.225:9985/stream/channelid/519425302?profile=pass
+
 #EXTINF:-1 group-title="TV",TELE 1 HD
 http://193.235.65.225:9985/stream/channelid/1991696418?profile=pass
+
 #EXTINF:-1 group-title="TV",24KZ TV
 http://193.235.65.225:9985/stream/channelid/2006100659?profile=pass
+
 #EXTINF:-1 group-title="TV",FB TV
-http://193.235.65.225:9985/stream/channelid/1046185779?profile=pass
+http://45.11.139.43:8555/geghama/index.m3u8
+
 #EXTINF:-1 group-title="TV",KABLO INFO HD
 http://193.235.65.225:9985/stream/channelid/1486224359?profile=pass
+
 #EXTINF:-1 group-title="TV",REHBER TV HD
 http://193.235.65.225:9985/stream/channelid/171541211?profile=pass
+
 #EXTINF:-1 group-title="TV",SEMERKAND HD
 http://193.235.65.225:9985/stream/channelid/1008069158?profile=pass
+
 #EXTINF:-1 group-title="TV",SEMERKAND WAY
 http://193.235.65.225:9985/stream/channelid/1525297398?profile=pass
+
 #EXTINF:-1 group-title="TV",TARIM ORMAN EKRANI HD
 http://193.235.65.225:9985/stream/channelid/840026117?profile=pass
+
 #EXTINF:-1 group-title="TV",TELENEWS
-http://193.235.65.225:9985/stream/channelid/1975297028?profile=pass
+https://stream1.28tv.online/TeleNewsCanal40/index.m3u8
+
 #EXTINF:-1 group-title="TV",SHOW MAX HD
 http://193.235.65.225:9985/stream/channelid/259220460?profile=pass
+
 #EXTINF:-1 group-title="TV",CNN TÜRK HD
 http://193.235.65.225:9985/stream/channelid/1535855244?profile=pass
+
 #EXTINF:-1 group-title="TV",EURO D HD
 http://193.235.65.225:9985/stream/channelid/1542970784?profile=pass
+
 #EXTINF:-1 group-title="TV",RUMELİ TV
 http://193.235.65.225:9985/stream/channelid/1196009156?profile=pass
+
 #EXTINF:-1 group-title="TV",TV 8 INT
 http://193.235.65.225:9985/stream/channelid/24432679?profile=pass
+
 #EXTINF:-1 group-title="TV",AL HADATH NEWS CHANNEL
 http://193.235.65.225:9985/stream/channelid/757845274?profile=pass
+
 #EXTINF:-1 group-title="TV",AL QURAN AL KAREEM TV
-http://193.235.65.225:9985/stream/channelid/1620380733?profile=pass
+http://m.live.net.sa:1935/live/quran/gmswf.m3u8
+
 #EXTINF:-1 group-title="TV",AL SUNNAH AL NABAWIYAH TV
-http://193.235.65.225:9985/stream/channelid/1807336484?profile=pass
+http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
+
 #EXTINF:-1 group-title="TV",KANAL B
 http://193.235.65.225:9985/stream/channelid/1255484128?profile=pass
+
 #EXTINF:-1 group-title="TV",VAN TV
 http://193.235.65.225:9985/stream/channelid/1946090393?profile=pass
+
 #EXTINF:-1 group-title="TV",GRT
 http://193.235.65.225:9985/stream/channelid/560704304?profile=pass
+
 #EXTINF:-1 group-title="TV",KANAL URFA
 http://193.235.65.225:9985/stream/channelid/812419498?profile=pass
+
 #EXTINF:-1 group-title="TV",LALEGUL TV
 http://193.235.65.225:9985/stream/channelid/1077623955?profile=pass
+
 #EXTINF:-1 group-title="TV",BRT 2 HD
 http://193.235.65.225:9985/stream/channelid/1174660954?profile=pass
+
 #EXTINF:-1 group-title="TV",GENC TV
 http://193.235.65.225:9985/stream/channelid/91502?profile=pass
+
 #EXTINF:-1 group-title="TV",HDKARADENIZ
 http://193.235.65.225:9985/stream/channelid/402567991?profile=pass
+
 #EXTINF:-1 group-title="TV",KANAL 33
 http://193.235.65.225:9985/stream/channelid/737309309?profile=pass
+
 #EXTINF:-1 group-title="TV",KANAL AVRUPA
 http://193.235.65.225:9985/stream/channelid/807032258?profile=pass
+
 #EXTINF:-1 group-title="TV",KANAL T
 http://193.235.65.225:9985/stream/channelid/937855556?profile=pass
+
 #EXTINF:-1 group-title="TV",KIBRIS TV HD
 http://193.235.65.225:9985/stream/channelid/339484874?profile=pass
+
 #EXTINF:-1 group-title="TV",KUDUS TV
 http://193.235.65.225:9985/stream/channelid/935381064?profile=pass
+
 #EXTINF:-1 group-title="TV",LUYS TV
 http://193.235.65.225:9985/stream/channelid/437047277?profile=pass
+
 #EXTINF:-1 group-title="TV",NR1 TURK TV
 http://193.235.65.225:9985/stream/channelid/1565452047?profile=pass
+
 #EXTINF:-1 group-title="TV",CAN TEMPO TV
 http://193.235.65.225:9985/stream/channelid/843958927?profile=pass
+
 #EXTINF:-1 group-title="TV",CIFTCI TV
 http://193.235.65.225:9985/stream/channelid/1552578835?profile=pass
+
 #EXTINF:-1 group-title="TV",ER TV
 http://193.235.65.225:9985/stream/channelid/1619143193?profile=pass
+
 #EXTINF:-1 group-title="TV",ES TV
 http://193.235.65.225:9985/stream/channelid/593245989?profile=pass
+
 #EXTINF:-1 group-title="TV",GRT
 http://193.235.65.225:9985/stream/channelid/1702340890?profile=pass
+
 #EXTINF:-1 group-title="TV",IKRA TV
 http://193.235.65.225:9985/stream/channelid/2054314477?profile=pass
+
 #EXTINF:-1 group-title="TV",KANAL 12
 http://193.235.65.225:9985/stream/channelid/2078879077?profile=pass
+
 #EXTINF:-1 group-title="TV",KANAL 15
 http://193.235.65.225:9985/stream/channelid/2106995068?profile=pass
+
 #EXTINF:-1 group-title="TV",KANAL 26
-http://193.235.65.225:9985/stream/channelid/1812291583?profile=pass
+https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
+
 #EXTINF:-1 group-title="TV",KANAL FIRAT
 http://193.235.65.225:9985/stream/channelid/236234514?profile=pass
+
 #EXTINF:-1 group-title="TV",KANAL V
 http://193.235.65.225:9985/stream/channelid/1261287456?profile=pass
+
 #EXTINF:-1 group-title="TV",MALATYA VUSLAT TV
 http://193.235.65.225:9985/stream/channelid/1337627521?profile=pass
+
 #EXTINF:-1 group-title="TV",MERCAN TV
 http://193.235.65.225:9985/stream/channelid/1345206014?profile=pass
+
 #EXTINF:-1 group-title="TV",MK TV
-http://193.235.65.225:9985/stream/channelid/1582082177?profile=pass
+https://us1.ottstream.live:17071/C352/index.m3u8?token=GGfkFV4$TXeZjt3i
+
 #EXTINF:-1 group-title="TV",ON 4 TV
-http://193.235.65.225:9985/stream/channelid/1934601425?profile=pass
+https://hls.4utv.live/hls/stream.m3u8
+
 #EXTINF:-1 group-title="TV",SUN RTV
-http://193.235.65.225:9985/stream/channelid/1740045451?profile=pass
+https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playlist.m3u8
+
 #EXTINF:-1 group-title="TV",Tivi6
-http://193.235.65.225:9985/stream/channelid/354383327?profile=pass
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
+
 #EXTINF:-1 group-title="TV",HALK TV HD
 http://193.235.65.225:9985/stream/channelid/1106113212?profile=pass
+
 #EXTINF:-1 group-title="TV",EGEMAX TV
 http://193.235.65.225:9985/stream/channelid/1536598008?profile=pass
+
 #EXTINF:-1 group-title="TV",EKINTURK TV
 http://193.235.65.225:9985/stream/channelid/1026914544?profile=pass
+
 #EXTINF:-1 group-title="TV",TV DEN
 http://193.235.65.225:9985/stream/channelid/370939791?profile=pass
+
 #EXTINF:-1 group-title="TV",TV KAYSERİ
 http://193.235.65.225:9985/stream/channelid/1139576964?profile=pass
+
 #EXTINF:-1 group-title="TV",360 HD
 http://193.235.65.225:9985/stream/channelid/1729117213?profile=pass
+
 #EXTINF:-1 group-title="TV",EDESSA TV
-http://193.235.65.225:9985/stream/channelid/2034454971?profile=pass
+https://canli.edessatv.com/hls/stream.m3u8
+
 #EXTINF:-1 group-title="TV",KANAL 7 HD
 http://193.235.65.225:9985/stream/channelid/309575523?profile=pass
+
 #EXTINF:-1 group-title="TV",KOZA TV HD
 http://193.235.65.225:9985/stream/channelid/1109429335?profile=pass
+
 #EXTINF:-1 group-title="TV",SERCEM TV
-http://193.235.65.225:9985/stream/channelid/1687900959?profile=pass
+https://canli.sercemtv.com.tr/hls/0/stream.m3u8
+
 #EXTINF:-1 group-title="TV",ULKE TV HD
 http://193.235.65.225:9985/stream/channelid/1316291126?profile=pass
+
 #EXTINF:-1 group-title="TV",TRT HABER HD
 http://193.235.65.225:9985/stream/channelid/658262252?profile=pass
+
 #EXTINF:-1 group-title="TV",TRT KURDI HD
 http://193.235.65.225:9985/stream/channelid/1196138395?profile=pass
+
 #EXTINF:-1 group-title="TV",AL SUNNAH AL NABAWIYAH
 http://193.235.65.225:9985/stream/channelid/907987883?profile=pass
+
 #EXTINF:-1 group-title="TV",AL ZAHRA TV
 http://193.235.65.225:9985/stream/channelid/1116057161?profile=pass
+
 #EXTINF:-1 group-title="TV",GONCA TV
 http://193.235.65.225:9985/stream/channelid/252057948?profile=pass
+
 #EXTINF:-1 group-title="TV",TGRT HABER SD
 http://193.235.65.225:9985/stream/channelid/265746085?profile=pass
+
 #EXTINF:-1 group-title="TV",TGRT HD
 http://193.235.65.225:9985/stream/channelid/2140426215?profile=pass
+
 #EXTINF:-1 group-title="TV",TRT EBA
 http://193.235.65.225:9985/stream/channelid/1467011580?profile=pass
+
 #EXTINF:-1 group-title="TV",EKOTURK HD
 http://193.235.65.225:9985/stream/channelid/178824782?profile=pass
+
 #EXTINF:-1 group-title="TV",TEK RUMELI TV
 http://193.235.65.225:9985/stream/channelid/1600691777?profile=pass
+
 #EXTINF:-1 group-title="TV",HALK TV
 http://193.235.65.225:9985/stream/channelid/1542595524?profile=pass
+
 #EXTINF:-1 group-title="TV",STOON TV
 http://193.235.65.225:9985/stream/channelid/486709551?profile=pass
+
 #EXTINF:-1 group-title="TV",TGRT HABER HD
 http://193.235.65.225:9985/stream/channelid/1014092225?profile=pass
+
 #EXTINF:-1 group-title="TV",LINE TV
 http://193.235.65.225:9985/stream/channelid/1487904792?profile=pass
+
 #EXTINF:-1 group-title="TV",MELTEM TV
 http://193.235.65.225:9985/stream/channelid/715832965?profile=pass
+
 #EXTINF:-1 group-title="TV",TH TURKHABER
 http://193.235.65.225:9985/stream/channelid/1443679825?profile=pass
+
 #EXTINF:-1 group-title="TV",ULUSAL 1 TV
 http://193.235.65.225:9985/stream/channelid/1008546436?profile=pass
+
 #EXTINF:-1 group-title="TV",ADA TV
 http://193.235.65.225:9985/stream/channelid/90037700?profile=pass
+
 #EXTINF:-1 group-title="TV",ON4 TV
 http://193.235.65.225:9985/stream/channelid/250621644?profile=pass
+
 #EXTINF:-1 group-title="TV",PATI TV
 http://193.235.65.225:9985/stream/channelid/1843176738?profile=pass
+
 #EXTINF:-1 group-title="TV",TURKSAT TANITIM HD
 http://193.235.65.225:9985/stream/channelid/2127585789?profile=pass
+
 #EXTINF:-1 group-title="TV",TV 2020
 http://193.235.65.225:9985/stream/channelid/293265055?profile=pass
+
 #EXTINF:-1 group-title="TV",İLKE TV
 http://193.235.65.225:9985/stream/channelid/1343339504?profile=pass
+
 #EXTINF:-1 group-title="TV",AKSU TV
 http://193.235.65.225:9985/stream/channelid/1232663783?profile=pass
+
 #EXTINF:-1 group-title="TV",BRTV ANADOLU
 http://193.235.65.225:9985/stream/channelid/2001093958?profile=pass
+
 #EXTINF:-1 group-title="TV",DOST TV
 http://193.235.65.225:9985/stream/channelid/1360234900?profile=pass
+
 #EXTINF:-1 group-title="TV",FLASH TV
 http://193.235.65.225:9985/stream/channelid/428254600?profile=pass
+
 #EXTINF:-1 group-title="TV",GUNEYDOGU TV
 http://193.235.65.225:9985/stream/channelid/1609319269?profile=pass
+
 #EXTINF:-1 group-title="TV",SZC
 http://193.235.65.225:9985/stream/channelid/2052938820?profile=pass
+
 #EXTINF:-1 group-title="TV",TRT MUZIK HD
 http://193.235.65.225:9985/stream/channelid/102722595?profile=pass
+
 #EXTINF:-1 group-title="TV",TRT SPOR HD
 http://193.235.65.225:9985/stream/channelid/129648064?profile=pass
+
 #EXTINF:-1 group-title="TV",TRT WORLD HD
 http://193.235.65.225:9985/stream/channelid/1714585249?profile=pass
+
