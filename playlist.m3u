@@ -283,7 +283,7 @@ http://mfe.cliptv.az/dash/ATV_Turk_HDufk050056_re.ism/playlist.mpd
 http://185.32.44.154/atvturk/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Csm_239-101_import_eef1b9d1cc.png/revision/latest?cb=20170823184203" group-title="TURKİYE 📡",ATV Türkiye 
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 
@@ -1083,7 +1083,7 @@ https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/228/index.m3u8
 
 #EXTINF:0 CUID="112" group-title="FUTBOL ⚽",Eurosport 2 HD
-http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/234/index.m3u8
+http://91.205.196.7:8000/play/a02v
 
 #EXTINF:-1 tvg-id="91" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00091.png" group-title="FUTBOL ⚽",Eurosport 1
 http://178.134.1.158:8081/eurosport/index.m3u8?token=tva.in.ua
@@ -1101,7 +1101,7 @@ http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
 http://qvnpbz2k.rostelekom.xyz/iptv/PYNV3ND2WZ7YHR/19073/index.m3u
 
 #EXTINF: -1 tvg-logo="http://epg.one/img2/2051.png" group-title="FUTBOL ⚽", Матч! 
-http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/535/index.m3u8
+http://45.132.87.69:8080/match/index.m3u8
 
 #EXTINF: -1 tvg-id="2005" tvg-name="MATCH! Futbol 3" tvg-logo="http://stb.ru-tv.site/images/logo_chanel/MATCHTVHD200.png" group-title="FUTBOL ⚽", Матч! HD 
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/212/index.m3u8
@@ -1354,7 +1354,7 @@ http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/2416/index.m3u8
 
 #EXTINF:0 tvg-id="61" tvg-logo="http://tv.kubtel.ru/tv_icon/zoopark.png" group-title="DOCUMENTARY 🌍",Зоопарк
 #EXTGRP:DOCUMENTARY 🌍
-http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/9097/index.m3u8
+http://178.134.1.158:8081/zoopark/index.m3u8
 
 #EXTINF:0 tvg-id="73" tvg-logo="http://tv.kubtel.ru/tv_icon/ohota-i-ribalka.png" group-title="DOCUMENTARY 🌍",Охота и рыбалка
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
@@ -1367,7 +1367,7 @@ http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/5045/index.m3u8
 
 #EXTINF:0,Travel Channel HD
 #EXTGRP:DOCUMENTARY 🌍
-http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/233/index.m3u8
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 
 #EXTINF:0 tvg-id="339" tvg-logo="http://tv.kubtel.ru/tv_icon/ZHivayapriroda.png" group-title="DOCUMENTARY 🌍",Живая природа
 #EXTGRP:DOCUMENTARY 🌍
@@ -1451,7 +1451,7 @@ http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/2399/index.m3u8
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/20065/index.m3u8
 
 #EXTINF:-1 group-title="SETANTA" tvg-logo="http://epg.one/img/7238.png",Setanta Sports 1 HD KZ
-http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/16026/index.m3u8
+http://85.117.61.97:8000/play/a03a/index.m3u8
 
 #EXTINF:-1 group-title="SETANTA" tvg-logo="http://epg.one/img/7239.png",Setanta Sports 2 HD KZ
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/16025/index.m3u8
@@ -1555,7 +1555,7 @@ http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/124/index.m3u8
 http://91.205.196.7:8000/play/a02z
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2044.png",Матч Футбол 1 HD
-http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/222/index.m3u8
+http://185.57.68.33/110/mpegts
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2044.png",Матч Футбол 1 HD 50
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/10015/index.m3u8
@@ -1649,7 +1649,7 @@ http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/225/index.m3u8
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/9034/index.m3u8
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2050.png",Матч Боец HD 50
-http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/10014/index.m3u8
+http://91.205.196.7:8000/play/a02s
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2050.png",Матч Боец HD 50 orig
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/9032/index.m3u8
@@ -1666,7 +1666,7 @@ http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/207/index.m3u8
 http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/528/index.m3u8
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2003.png",Матч Арена HD
-http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/207/index.m3u8
+http://85.117.61.97:8000/play/a04z/index.m3u8
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2003.png",Матч Арена HD orig
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/9010/index.m3u8
@@ -1676,10 +1676,10 @@ http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/9010/index.m3u8
 http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/107/index.m3u8
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2042.png",Матч! Страна
-http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/107/index.m3u8
+http://nl4.iptv.monster/play/134/94447FD31B88A87/video.m3u8
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2042.png",Матч! Страна HD
-http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/19219/index.m3u8
+http://85.117.61.97:8000/play/a050/index.m3u8
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2042.png",Матч! Страна orig
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/9157/index.m3u8
@@ -2538,7 +2538,7 @@ http://193.235.65.225:9985/stream/channelid/488467116?profile=pass
 http://193.235.65.225:9985/stream/channelid/1928873174?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",DIYANET TV HD
-https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/diyanettv.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",TGRT BELGESEL HD
 http://193.235.65.225:9985/stream/channelid/1007330064?profile=pass
@@ -2631,13 +2631,13 @@ http://193.235.65.225:9985/stream/channelid/1261827984?profile=pass
 http://193.235.65.225:9985/stream/channelid/58141546?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",KRT TV HD
-http://193.235.65.225:9985/stream/channelid/1808805075?profile=pass
+https://yt.dunyanin-yabancisi.workers.dev/krtcanli.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",ORDU ALTAS TV
 http://193.235.65.225:9985/stream/channelid/667735111?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",TMB TV
-http://193.235.65.225:9985/stream/channelid/1053390888?profile=pass
+https://edge-f.swagit.com/live/miamibeachfl/live-1-a/playlist.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",TV 1
 http://193.235.65.225:9985/stream/channelid/626475883?profile=pass
@@ -2655,7 +2655,7 @@ http://193.235.65.225:9985/stream/channelid/1549146141?profile=pass
 http://193.235.65.225:9985/stream/channelid/2043262214?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",ZAROK TV
-http://193.235.65.225:9985/stream/channelid/1861686209?profile=pass
+https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",TRT BELGESEL HD
 http://193.235.65.225:9985/stream/channelid/1699908415?profile=pass
