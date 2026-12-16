@@ -249,7 +249,7 @@ https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8
 https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
 
 #EXTINF: -1 tvg-id="KanalD.tr" tvg-logo="https://i.postimg.cc/0j8cWVq8/Kanal-D-HD-(2008-2011).webp" group-title="TURKİYE 📡", KANAL D FHD 
-https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=da2109ea-5dfe-4107-89ab-23593336ed61
+https://yt.dunyanin-yabancisi.workers.dev/kanald.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/1/1c/KANALD_HD.png"group-title="TURKİYE 📡", KANAL D HD 
 https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/track_4_1250/playlist.m3u8
@@ -418,7 +418,7 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W3pWps9T/ei-1696522357426-removebg-preview.png" group-title="TURKİYE 📡",TRT haber SD
-https://ensonhaber-live.ercdn.net/trthaber/trthaber.m3u8
+https://yt.dunyanin-yabancisi.workers.dev/trthaber.m3u8
 
 #EXTINF: -1 tvg-id="TRTMuzik.tr" tvg-logo="http://assets.tvcdn.net/e9efa31e-106b-40e0-ab4e-a760061c7ad6.png" group-title="TURKİYE 📡", TRT Müzik
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
@@ -926,7 +926,7 @@ http://ru3.hls.gd/ch1693/mono.m3u8?token=gasanov.v2_ecu2MFVXuGztsBf-cHdiuUrMo6GB
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/2177/index.m3u8
 
 #EXTINF:-1  group-title="FUTBOL ⚽ "  tvg-id="digisport1"  tvg-logo="https://iptvx.one/picons/digisport1.png" ,Digi Sport 1
-http://91.201.172.14:35005
+http://92.83.151.161:8808/play/a041/index.m3u8
 
 #EXTINF: -1 tvg-logo="http://epg.one/img2/2906.png" group-title="FUTBOL ⚽", DİGİ sport
 #EXTGRP:FUTBOL ⚽ 
@@ -2205,7 +2205,7 @@ http://85.117.61.84/mirseriala/index.m3u8
 http://91.205.196.7:8000/play/a02n
 
 #EXTINF:-1 group-title="IZONE", Hollywood HD
-http://212.42.102.51:802/play/hollywood
+http://185.121.1.163:8083/Bollywood/index.m3u8
 
 #EXTINF:-1 group-title="IZONE", VIP Megahit HD
 http://85.117.61.97:8000/play/a00t/index.m3u8
@@ -2801,7 +2801,7 @@ http://193.235.65.225:9985/stream/channelid/1934601425?profile=pass
 http://193.235.65.225:9985/stream/channelid/1740045451?profile=pass
 
 #EXTINF:-1,Tivi6
-http://193.235.65.225:9985/stream/channelid/354383327?profile=pass
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
 
 #EXTINF:-1,HALK TV HD
 http://193.235.65.225:9985/stream/channelid/1106113212?profile=pass
@@ -2831,7 +2831,7 @@ http://193.235.65.225:9985/stream/channelid/309575523?profile=pass
 http://193.235.65.225:9985/stream/channelid/1109429335?profile=pass
 
 #EXTINF:-1,SERCEM TV
-http://193.235.65.225:9985/stream/channelid/1687900959?profile=pass
+https://canli.sercemtv.com.tr/hls/0/stream.m3u8
 
 #EXTINF:-1,ULKE TV HD
 http://193.235.65.225:9985/stream/channelid/1316291126?profile=pass
