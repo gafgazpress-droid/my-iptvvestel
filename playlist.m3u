@@ -2474,13 +2474,11 @@ http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551789
 #EXTINF:-1 tvg-name="NTV HD" tvg-logo="https://images.ntv.com.tr/images/apple-touch-icon.png" group-title="TR ☀️ BONUS",NTV HD
 https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 
-*locked
+
 
 #EXTINF:-1,TRT1 HD
 http://193.235.65.225:9985/stream/channelid/30302340?profile=pass
-
-#EXTINF:-1,AL QURAN AL KAREEM TV
-http://193.235.65.225:9985/stream/channelid/909239923?profile=pass
+ 
 
 #EXTINF:-1,AS
 http://193.235.65.225:9985/stream/channelid/497663974?profile=pass
