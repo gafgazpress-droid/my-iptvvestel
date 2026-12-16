@@ -20,3 +20,4 @@
 # [KANAL TAPILMADI] QRUP:KÖHNƏ QRUP ADI | * | qrup | YENİ QRUP ADI
 # [İCRA EDİLDİ (156 kanal)] QRUP:TV | * | qrup | TURKSAT
 # [KANAL TAPILMADI] TURKSAT | T24 | ad | T24 Türk
+TURKSAT | T 24 | ad | T24 Türk
