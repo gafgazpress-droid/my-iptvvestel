@@ -67,7 +67,7 @@ def detect_country(extinf: str, name: str, default_country: str = "GENERAL") -> 
 def detect_country_from_url(url: str) -> str:
     lower = url.lower()
     for code in COUNTRY_ALIASES:
-        if re.search(rf'[/_-]{code.lower()}\.m3u', lower):
+        if re.search(rf'(^|[/_-]){code.lower()}([/_-]|\.m3u)', lower):
             return code
     return "GENERAL"
 
@@ -172,22 +172,31 @@ def is_stream_working(url: str) -> bool:
 
 
 def fetch_alternative_channels():
+    """Həm sources.txt-dəki onlayn linkləri, həm də GitHub-a yüklənmiş hazır M3U fayllarını oxuyur."""
     alt_channels = []
     try:
         with open(SOURCES_FILE, "r", encoding="utf-8") as f:
-            source_urls = [line.strip() for line in f if line.strip() and not line.strip().startswith("#")]
+            source_items = [line.strip() for line in f if line.strip() and not line.strip().startswith("#")]
     except FileNotFoundError:
         return []
 
-    for s_url in source_urls:
+    for item in source_items:
         try:
-            resp = requests.get(s_url, headers=HEADERS, timeout=15)
-            if resp.status_code == 200:
-                def_country = detect_country_from_url(s_url)
-                _, parsed = parse_m3u(resp.text, default_country=def_country)
-                alt_channels.extend(parsed)
+            if item.startswith(("http://", "https://")):
+                resp = requests.get(item, headers=HEADERS, timeout=15)
+                if resp.status_code == 200:
+                    def_country = detect_country_from_url(item)
+                    _, parsed = parse_m3u(resp.text, default_country=def_country)
+                    alt_channels.extend(parsed)
+                    print(f"Onlayn mənbə oxundu: {item} ({len(parsed)} kanal)")
+            else:
+                with open(item, "r", encoding="utf-8") as local_f:
+                    def_country = detect_country_from_url(item)
+                    _, parsed = parse_m3u(local_f.read(), default_country=def_country)
+                    alt_channels.extend(parsed)
+                    print(f"Yüklənmiş fayl oxundu: {item} ({len(parsed)} kanal)")
         except Exception as e:
-            print(f"Mənbə xətası ({s_url}): {e}")
+            print(f"Mənbə xətası ({item}): {e}")
 
     return alt_channels
 
@@ -238,7 +247,7 @@ def match_channel(ch, scope: str, name_pattern: str) -> bool:
 
 
 def apply_manual_edits(my_channels):
-    """edits.txt faylındakı qrup, qismən ad və ardıcıl (url_sira/logo_sira) əmrlərini icra edir."""
+    """edits.txt faylındakı bütün əmrləri icra edir."""
     try:
         with open(EDITS_FILE, "r", encoding="utf-8") as f:
             lines = f.read().splitlines()
@@ -264,6 +273,52 @@ def apply_manual_edits(my_channels):
         scope_req, name_pat, action = parts[0], parts[1], fold_text(parts[2])
         value = parts[3] if len(parts) > 3 else ""
 
+        # 1. Yeni qrup yaradıb tək kanal əlavə etmək
+        if action == "elave" and value:
+            target_group = scope_req.split(":", 1)[1].strip() if scope_req.upper().startswith("QRUP:") else scope_req.strip()
+            logo_val = parts[4] if len(parts) > 4 else ""
+            extinf_line = f'#EXTINF:-1 tvg-logo="{logo_val}" group-title="{target_group}",{name_pat}'
+            my_channels.append({
+                "meta": [extinf_line],
+                "url": value,
+                "name": name_pat,
+                "country": detect_country(extinf_line, name_pat),
+                "quality": detect_quality(extinf_line, name_pat),
+                "norm_name": normalize_name(name_pat),
+                "locked": any(g in fold_text(target_group) for g in LOCKED_GROUPS),
+            })
+            used_urls.add(value)
+            new_edit_lines.append(f"# [İCRA EDİLDİ (1 kanal əlavə olundu)] {stripped}")
+            continue
+
+        # 2. Hazır M3U linkindən yeni qrup yükləmək (yalnız işlək kanallar)
+        if action == "qrup_elave" and value.startswith(("http://", "https://")):
+            target_group = scope_req.split(":", 1)[1].strip() if scope_req.upper().startswith("QRUP:") else scope_req.strip()
+            try:
+                resp = requests.get(value, headers=HEADERS, timeout=15)
+                added_count = 0
+                if resp.status_code == 200:
+                    _, imported = parse_m3u(resp.text, default_country=detect_country_from_url(value))
+                    with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
+                        statuses = list(executor.map(lambda c: is_stream_working(c["url"]), imported))
+                    for imp_ch, ok in zip(imported, statuses):
+                        if not ok or imp_ch["url"] in used_urls:
+                            continue
+                        ext_idx = next((i for i, m in enumerate(imp_ch["meta"]) if m.strip().startswith("#EXTINF")), None)
+                        if ext_idx is not None:
+                            imp_ch["meta"][ext_idx] = set_extinf_attr(imp_ch["meta"][ext_idx], "group-title", target_group)
+                        else:
+                            imp_ch["meta"].append(f'#EXTINF:-1 group-title="{target_group}",{imp_ch["name"]}')
+                        my_channels.append(imp_ch)
+                        used_urls.add(imp_ch["url"])
+                        added_count += 1
+                status = f"İCRA EDİLDİ ({added_count} işlək kanal əlavə olundu)" if added_count > 0 else "İŞLƏK KANAL TAPILMADI"
+            except Exception as e:
+                status = f"XƏTA ({e})"
+            new_edit_lines.append(f"# [{status}] {stripped}")
+            continue
+
+        # 3. Ardıcıllıqla link və ya loqo yeniləmək
         if action in ("url_sira", "logo_sira"):
             names = [n.strip() for n in name_pat.split(",") if n.strip()]
             values = [v.strip() for v in value.split(",") if v.strip()]
@@ -281,9 +336,9 @@ def apply_manual_edits(my_channels):
                         break
             status = f"İCRA EDİLDİ ({matched_count} kanal)" if matched_count > 0 else "KANAL TAPILMADI"
             new_edit_lines.append(f"# [{status}] {stripped}")
-            print(f"[{status}] {stripped}")
             continue
 
+        # 4. Standart tək və ya qrup üzrə əməliyyatlar
         matched_count = 0
         for idx, ch in enumerate(my_channels):
             if not match_channel(ch, scope_req, name_pat):
