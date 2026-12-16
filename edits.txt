@@ -19,3 +19,4 @@
 # [KANAL TAPILMADI] QRUP:YENİ QRUP | Kanal 2 | elave | https://link2.m3u8
 # [KANAL TAPILMADI] QRUP:KÖHNƏ QRUP ADI | * | qrup | YENİ QRUP ADI
 # [İCRA EDİLDİ (156 kanal)] QRUP:TV | * | qrup | TURKSAT
+TURKSAT | T24 | ad | T24 Türk
