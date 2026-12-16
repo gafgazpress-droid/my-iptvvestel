@@ -21,3 +21,4 @@
 # [İCRA EDİLDİ (156 kanal)] QRUP:TV | * | qrup | TURKSAT
 # [KANAL TAPILMADI] TURKSAT | T24 | ad | T24 Türk
 # [KANAL TAPILMADI] TURKSAT | T 24 | ad | T24 Türk
+yedek.m3u
