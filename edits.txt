@@ -22,3 +22,4 @@
 # [KANAL TAPILMADI] TURKSAT | T24 | ad | T24 Türk
 # [KANAL TAPILMADI] TURKSAT | T 24 | ad | T24 Türk
 yedek.m3u
+QRUP:TURKİYE 📡 | * | yenile |
