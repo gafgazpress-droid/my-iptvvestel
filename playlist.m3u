@@ -2596,7 +2596,7 @@ http://193.235.65.225:9985/stream/channelid/632169331?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",YILDIZ EN TV HD
 http://193.235.65.225:9985/stream/channelid/2052679255?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",A HABER
 http://193.235.65.225:9985/stream/channelid/182549873?profile=pass
 
@@ -2653,9 +2653,9 @@ http://193.235.65.225:9985/stream/channelid/764389588?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",TV42
 http://193.235.65.225:9985/stream/channelid/1549146141?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",24 HD
-https://ztnr.rtve.es/ztnr/6108703.m3u8
+http://193.235.65.225:9985/stream/channelid/2043262214?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",ZAROK TV
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
@@ -2668,15 +2668,15 @@ http://193.235.65.225:9985/stream/channelid/1852388983?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",TRT TURK HD
 http://193.235.65.225:9985/stream/channelid/519425302?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",TELE 1 HD
-http://190.93.224.42/LA-TELE/index.m3u8
+http://193.235.65.225:9985/stream/channelid/1991696418?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",24KZ TV
 http://193.235.65.225:9985/stream/channelid/2006100659?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",FB TV
-http://45.11.139.43:8555/geghama/index.m3u8
+http://193.235.65.225:9985/stream/channelid/1046185779?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",KABLO INFO HD
 http://193.235.65.225:9985/stream/channelid/1486224359?profile=pass
@@ -2692,13 +2692,13 @@ http://193.235.65.225:9985/stream/channelid/1525297398?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",TARIM ORMAN EKRANI HD
 http://193.235.65.225:9985/stream/channelid/840026117?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",TELENEWS
-https://stream1.28tv.online/TeleNewsCanal40/index.m3u8
+http://193.235.65.225:9985/stream/channelid/1975297028?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",SHOW MAX HD
 http://193.235.65.225:9985/stream/channelid/259220460?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",CNN TÜRK HD
 http://193.235.65.225:9985/stream/channelid/1535855244?profile=pass
 
