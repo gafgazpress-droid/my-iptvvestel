@@ -393,7 +393,6 @@ https://yt.dunyanin-yabancisi.workers.dev/haberturktv.m3u8
 #EXTINF: -1 tvg-id="NTV.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b5/NTV_logo.png" group-title="TURKİYE 📡", NTV TR
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=7c4bb802-0c41-409e-8cd2-799984995694
 
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0N7yKbzF/ei-1792516067077-removebg-preview.png" group-title="TURKİYE 📡",NTV HD TR
 http://185.32.44.154/ntvturk/index.m3u8
 
@@ -1279,7 +1278,7 @@ https://pubads.g.doubleclick.net/ssai/event/OQfdjUhHSDSlb1fJVzehsQ/master.m3u8
 https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
 
 #EXTINF: -1 tvg-id="one:2327" tvg-name="one:2327" tvg-logo="https://graph.facebook.com/abcnews.au/picture?width=200&height=200" group-title="NEWS 📡", ABC NEWS 
-https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+https://stream.ottlive.co.in/anb/index.m3u8
 
 #EXTINF:-1 group-title="NEWS 📡" tvg-logo="https://i.imgur.com/Wc5Z3iS.png",WION
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
@@ -1647,7 +1646,7 @@ http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/529/index.m3u8
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/529/index.m3u8
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2050.png",Матч Боец HD
-http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/225/index.m3u8
+http://91.205.196.7:8000/play/a02s
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2050.png",Матч Боец HD orig
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/9034/index.m3u8
@@ -1693,7 +1692,7 @@ http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/9157/index.m3u8
 http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/123/index.m3u8
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2043.png",Матч! Планета
-http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/123/index.m3u8
+http://91.205.196.7:8000/play/a02u
 
 #EXTINF:0,Матч! Боец
 #EXTGRP:МАТЧ!
@@ -2551,7 +2550,7 @@ http://193.235.65.225:9985/stream/channelid/1007330064?profile=pass
 https://operativmm.az/tvs/az/stream9/index.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",GUNEYDOGU TV
-http://193.235.65.225:9985/stream/channelid/497989455?profile=pass
+https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",HRT TV
 http://193.235.65.225:9985/stream/channelid/2047085210?profile=pass
@@ -2617,10 +2616,10 @@ http://193.235.65.225:9985/stream/channelid/2048760716?profile=pass
 http://193.235.65.225:9985/stream/channelid/1444326899?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",BIR TV
-http://193.235.65.225:9985/stream/channelid/1108116296?profile=pass
+https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",FREEDOM
-http://193.235.65.225:9985/stream/channelid/537404600?profile=pass
+https://dash4.antik.sk/live/test_uatv/playlist.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",KANAL 3 HD
 http://193.235.65.225:9985/stream/channelid/1115577229?profile=pass
@@ -2644,10 +2643,10 @@ http://193.235.65.225:9985/stream/channelid/667735111?profile=pass
 https://edge-f.swagit.com/live/miamibeachfl/live-1-a/playlist.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",TV 1
-http://193.235.65.225:9985/stream/channelid/626475883?profile=pass
+http://tv.cdn.xsg.ge/gpb-2tv/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",TV 264
-http://193.235.65.225:9985/stream/channelid/1606297211?profile=pass
+https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",TV 52
 http://193.235.65.225:9985/stream/channelid/764389588?profile=pass
@@ -2656,7 +2655,7 @@ http://193.235.65.225:9985/stream/channelid/764389588?profile=pass
 http://193.235.65.225:9985/stream/channelid/1549146141?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",24 HD
-http://193.235.65.225:9985/stream/channelid/2043262214?profile=pass
+https://ztnr.rtve.es/ztnr/6108703.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",ZAROK TV
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
@@ -2671,7 +2670,7 @@ http://193.235.65.225:9985/stream/channelid/1852388983?profile=pass
 http://193.235.65.225:9985/stream/channelid/519425302?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",TELE 1 HD
-http://193.235.65.225:9985/stream/channelid/1991696418?profile=pass
+http://190.93.224.42/LA-TELE/index.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",24KZ TV
 http://193.235.65.225:9985/stream/channelid/2006100659?profile=pass
@@ -2761,7 +2760,7 @@ http://193.235.65.225:9985/stream/channelid/339484874?profile=pass
 http://193.235.65.225:9985/stream/channelid/935381064?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",LUYS TV
-http://193.235.65.225:9985/stream/channelid/437047277?profile=pass
+https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",NR1 TURK TV
 http://193.235.65.225:9985/stream/channelid/1565452047?profile=pass
@@ -2773,10 +2772,10 @@ http://193.235.65.225:9985/stream/channelid/843958927?profile=pass
 http://193.235.65.225:9985/stream/channelid/1552578835?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",ER TV
-http://193.235.65.225:9985/stream/channelid/1619143193?profile=pass
+http://45.11.139.43:8555/fitnes/index.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",ES TV
-http://193.235.65.225:9985/stream/channelid/593245989?profile=pass
+https://retv2132.cloudycdn.services/slive/_definst_/retv_retv_channel_5k7_42787_default_891_hls.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",GRT
 http://193.235.65.225:9985/stream/channelid/1702340890?profile=pass
@@ -2905,7 +2904,7 @@ http://193.235.65.225:9985/stream/channelid/1008546436?profile=pass
 http://193.235.65.225:9985/stream/channelid/90037700?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",ON4 TV
-http://193.235.65.225:9985/stream/channelid/250621644?profile=pass
+https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",PATI TV
 http://193.235.65.225:9985/stream/channelid/1843176738?profile=pass
