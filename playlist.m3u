@@ -2733,7 +2733,7 @@ http://193.235.65.225:9985/stream/channelid/560704304?profile=pass
 http://193.235.65.225:9985/stream/channelid/812419498?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",LALEGUL TV
-http://193.235.65.225:9985/stream/channelid/1077623955?profile=pass
+https://lbl.netmedya.net/hls/lalegultv.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",BRT 2 HD
 http://193.235.65.225:9985/stream/channelid/1174660954?profile=pass
