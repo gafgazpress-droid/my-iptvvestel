@@ -283,7 +283,7 @@ http://mfe.cliptv.az/dash/ATV_Turk_HDufk050056_re.ism/playlist.mpd
 http://185.32.44.154/atvturk/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Csm_239-101_import_eef1b9d1cc.png/revision/latest?cb=20170823184203" group-title="TURKİYE 📡",ATV Türkiye 
-https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 
@@ -447,7 +447,7 @@ https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 https://playtv4k.live/live/EVTELE/index.m3u8
 
 #EXTINF: -1 tvg-logo="http://assets.tvcdn.net/2a1808ad-733e-4223-a8b3-34be18ef21f9.png" group-title="TURKİYE 📡", Bloomberg HT
-https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
+https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
 
 #EXTINF:-1 tvg-logo="https://dsmart-static-v2.ercdn.net/content/6/tJ/96832/Thumbnail.png?v=638536021018302048" group-title="TURKİYE 📡",CNBC-e
 https://yt.dunyanin-yabancisi.workers.dev/cnbce.m3u8
@@ -1395,7 +1395,7 @@ https://proud-river-e20b.pantonum1.workers.dev/viasathistory.m3u8
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/Wb7Q3VvK/In-Shot-20260111-160647988.png" group-title="DOCUMENTARY 🌍",INVESTIGATION DISCOVERY
-https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
+http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/FshXNX4q/In-Shot-20260127-125514615.png" group-title="DOCUMENTARY 🌍",NATIONAL GEOGRAPHIC
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:C4:21:31&stream=197433&extension=ts&play_token=KlYOAvroqa
@@ -2949,5 +2949,5 @@ http://193.235.65.225:9985/stream/channelid/102722595?profile=pass
 http://193.235.65.225:9985/stream/channelid/129648064?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",TRT WORLD HD
-https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
+https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 
