@@ -444,7 +444,7 @@ http://105894.fly24.be:80/BurakKarakaya/pynW9rPDw1b/50847
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 
 #EXTINF: -1 tvg-id="Tele1.tr" tvg-logo="https://i.ibb.co/4Mhmggc/tele1.png" group-title="TURKİYE 📡", Tele1
-https://playtv4k.live/live/EVTELE/index.m3u8
+https://tele1-live.ercdn.net/tele1/tele1.m3u8
 
 #EXTINF: -1 tvg-logo="http://assets.tvcdn.net/2a1808ad-733e-4223-a8b3-34be18ef21f9.png" group-title="TURKİYE 📡", Bloomberg HT
 https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web
@@ -1134,7 +1134,7 @@ http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/530/index.m3u8
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/522/index.m3u8
 
 #EXTINF:-1 tvg-id="cnn" tvg-logo="https://iptvx.one/picons/cnn.png" group-title="NEWS 📡",CNN
-https://d3fzntptkfpmvg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6rc4k0y56fezj/CNNFAST_GB.m3u8
+https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_014/Stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CNNInt.TV" tvg-logo="https://graph.facebook.com/cnninternational/picture?width=320&height=320" group-title="NEWS 📡" tvg-name="CNN Internacional",CNN İnternational
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
@@ -2473,6 +2473,7 @@ http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551788
 
 #EXTINF:-1 tvg-name="Icel TV FHD" tvg-logo="https://i.imgur.com/CGwImKv.png" group-title="TR ☀️ BONUS",Icel TV FHD
 http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551789
+
 #LOCKED
 #EXTINF:-1 tvg-name="NTV HD" tvg-logo="https://images.ntv.com.tr/images/apple-touch-icon.png" group-title="TR ☀️ BONUS",NTV HD
 http://185.32.44.154/ntvturk/index.m3u8
@@ -2865,7 +2866,7 @@ https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
 https://m3u8-byte.alwaysdata.net/live/6.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",AL ZAHRA TV
-http://193.235.65.225:9985/stream/channelid/1116057161?profile=pass
+http://live.al-zahratv.com/live/playlist.m3u8?checkedby:hlscat.com
 
 #EXTINF:-1 group-title="TURKSAT",GONCA TV
 http://193.235.65.225:9985/stream/channelid/252057948?profile=pass
