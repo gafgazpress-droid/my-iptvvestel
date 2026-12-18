@@ -23,4 +23,4 @@
 # [KANAL TAPILMADI] TURKSAT | T 24 | ad | T24 Türk
 yedek.m3u
 # [İCRA EDİLDİ (84 kanal)] QRUP:TURKİYE 📡 | * | yenile |
-TURKSAT | T24 | logo | https://i.postimg.cc/MpPpwVrZ/T24-haber-sitesi-logo.jpg
+# [KANAL TAPILMADI] TURKSAT | T24 | logo | https://i.postimg.cc/MpPpwVrZ/T24-haber-sitesi-logo.jpg
