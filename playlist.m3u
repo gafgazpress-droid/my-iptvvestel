@@ -2473,14 +2473,14 @@ http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551788
 
 #EXTINF:-1 tvg-name="Icel TV FHD" tvg-logo="https://i.imgur.com/CGwImKv.png" group-title="TR ☀️ BONUS",Icel TV FHD
 http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551789
-
+#LOCKED
 #EXTINF:-1 tvg-name="NTV HD" tvg-logo="https://images.ntv.com.tr/images/apple-touch-icon.png" group-title="TR ☀️ BONUS",NTV HD
-https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
+http://185.32.44.154/ntvturk/index.m3u8
 
 #EXTINF:-1 tvg-id="medyascope_tv" tvg-name="Medyascope TV" tvg-logo="https://yt3.ggpht.com/xPEBpTKmuAv1HwL675CVDWduZoZNe8sa5hIipeIPKKdaV9FI-bB5r7j2qh6-hSj6mZWLWujSspc=s68-c-k-c0x00ffffff-no-rj" group-title="TURKSAT",Medyascope TV
 https://yt.dunyanin-yabancisi.workers.dev/medyascope_tv.m3u8
 
-#EXTINF:-1 tvg-id="t24" tvg-name="T24" tvg-logo="https://yt3.ggpht.com/LW8QLS6R6qI59OlFf1hMx5Dg4k3Yb0UCCWkU0_J6tX2gLGIG0KhtBpGYmr_AdFH3VnhaVuaJSGk=s68-c-k-c0x00ffffff-no-rj" group-title="TURKSAT",T24
+#EXTINF:-1 tvg-id="t24" tvg-name="T24" tvg-logo="https://i.postimg.cc/MpPpwVrZ/T24-haber-sitesi-logo.jpg" group-title="TURKSAT",T24 HD
 http://88.212.15.50/live/test_ct24_hevc/playlist.m3u8
 
 #EXTINF:-1 tvg-id="dmaxturkiye" tvg-name="DMAX Turkiye" tvg-logo="https://yt3.ggpht.com/7caGBnut6H9aFvL71oqhRbMEy1sE0VIO3oOvuhONRRdQKNzjNqjLW3ySJr-8NR1dnjKcNI62_g=s68-c-k-c0x00ffffff-no-rj" group-title="TURKSAT",DMAX Turkiye
@@ -2489,7 +2489,7 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/d
 #EXTINF:-1 tvg-id="apara" tvg-name="A Para" tvg-logo="https://yt3.ggpht.com/kVN8qF1qB-cXhjjKrwdWJ3IGOdZAy_nXBCtBEHu7xs2Wsqu_0nWyKX1hIBPxuGC9HkCPsAR6=s68-c-k-c0x00ffffff-no-rj" group-title="TURKSAT",A Para
 https://yt.dunyanin-yabancisi.workers.dev/apara.m3u8
 
-#EXTINF:-1 tvg-id="skynews" tvg-name="Sky News" tvg-logo="https://yt3.ggpht.com/dGnkztdrLtXRlzkdqReeL-NES2761xxmNVcJhGKqFpR0vQBoP9XaxnXF95FDpwrjyFr2iJvV8Es=s68-c-k-c0x00ffffff-no-rj" group-title="TURKSAT",Sky News
+#EXTINF:-1 tvg-id="skynews" tvg-name="Sky News" tvg-logo="https://yt3.https://graph.facebook.com/skynews/picture?width=200&height=200" group-title="TURKSAT",Sky News
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",TRT1 HD
