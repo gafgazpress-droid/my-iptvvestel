@@ -354,9 +354,9 @@ http://85.117.61.84/cnnturk/index.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/tg4jqG03/id-Ngze-R95c-1792653960020.png" group-title="TURKİYE 📡",CNN Turk
 https://yt.dunyanin-yabancisi.workers.dev/cnnturk.m3u8
-
+#LOCKED
 #EXTINF:0 tvg-logo="https://i.postimg.cc/Zn02NH82/In-Shot-20251214-115802475.png" group-title="TURKİYE 📡",KOZA TV
-https://yt.dunyanin-yabancisi.workers.dev/KozaTv.m3u8
+http://193.235.65.225:9985/stream/channelid/1109429335?profile=pass
 
 #EXTINF:-1 tvg-id="HalkTV.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/HalkTVLogo.jpg" group-title="TURKİYE 📡",Halk TV
 https://halktv-live.daioncdn.net/halktv/halktv_720p.m3u8
@@ -1996,10 +1996,10 @@ http://str.yodacdn.net/medeniyyettele/index.m3u8
 https://live.itv.az/itv.m3u8
 
 http://46.32.176.50/ictimaitv/index.m3u8
-
+#LOCKED
 #EXTINF:0 tvg-logo="https://i.postimg.cc/sg126ZT1/a.png",aztv 
 #EXTGRP:MIX 📡
-http://45.171.108.253:8888/ATV/index.m3u8
+http://flussonic.izone.az:80/aztv/mono.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/8cBDyLJJ/In-Shot-20250209-204416916.png",muz tv
 #EXTGRP:MIX 📡
@@ -2513,13 +2513,13 @@ http://193.235.65.225:9985/stream/channelid/1382523178?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",WITNESS EYE
 http://193.235.65.225:9985/stream/channelid/373932332?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",BLOOMBERGHT HD
 http://193.235.65.225:9985/stream/channelid/1617705684?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",HT SPOR HD
 http://193.235.65.225:9985/stream/channelid/280935547?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",KANAL 1 HD
 http://193.235.65.225:9985/stream/channelid/1999067270?profile=pass
 
@@ -2537,7 +2537,7 @@ http://193.235.65.225:9985/stream/channelid/90320431?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",AGRO TV
 http://193.235.65.225:9985/stream/channelid/488467116?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",EKOL TV HD
 http://193.235.65.225:9985/stream/channelid/1928873174?profile=pass
 
@@ -2585,13 +2585,13 @@ http://193.235.65.225:9985/stream/channelid/338043668?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",MELTEM TV
 http://193.235.65.225:9985/stream/channelid/1165725775?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",TV 100 HD
 http://193.235.65.225:9985/stream/channelid/2134985437?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",TV 5
 http://193.235.65.225:9985/stream/channelid/1066531531?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",TVNET HD
 http://193.235.65.225:9985/stream/channelid/632169331?profile=pass
 
@@ -2611,7 +2611,7 @@ http://193.235.65.225:9985/stream/channelid/1179032316?profile=pass
 #EXTINF:-1 group-title="TURKSAT",AKIT TV HD
 http://193.235.65.225:9985/stream/channelid/1904965082?profile=pass
 
-#EXTINF:-1 group-title="TURKSAT",BENG⅛ T⅛RK HD
+#EXTINF:-1 group-title="TURKSAT",BENGÜ TÜRK HD
 http://193.235.65.225:9985/stream/channelid/2048760716?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",BEYAZ TV HD
@@ -2675,7 +2675,7 @@ http://193.235.65.225:9985/stream/channelid/519425302?profile=pass
 #LOCKED
 #EXTINF:-1 group-title="TURKSAT",TELE 1 HD
 http://193.235.65.225:9985/stream/channelid/1991696418?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",24KZ TV
 http://193.235.65.225:9985/stream/channelid/2006100659?profile=pass
 
@@ -2714,7 +2714,7 @@ http://193.235.65.225:9985/stream/channelid/1542970784?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",RUMELİ TV
 http://193.235.65.225:9985/stream/channelid/1196009156?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",TV 8 INT
 http://193.235.65.225:9985/stream/channelid/24432679?profile=pass
 
@@ -2822,7 +2822,7 @@ https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playl
 
 #EXTINF:-1 group-title="TURKSAT",Tivi6
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",HALK TV HD
 http://193.235.65.225:9985/stream/channelid/1106113212?profile=pass
 
@@ -2837,17 +2837,17 @@ http://193.235.65.225:9985/stream/channelid/370939791?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",TV KAYSERİ
 http://193.235.65.225:9985/stream/channelid/1139576964?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",360 HD
 http://193.235.65.225:9985/stream/channelid/1729117213?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",EDESSA TV
 https://canli.edessatv.com/hls/stream.m3u8
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",KANAL 7 HD
 http://193.235.65.225:9985/stream/channelid/309575523?profile=pass
-
-#EXTINF:-1 group-title="TURKSAT",KOZA TV HD
+#LOCKED
+#EXTINF:-1 #EXTINF:0 tvg-logo="https://i.postimg.cc/j5DYJ6JZ/Screenshot-20261218-000912-Chrome.jpg"group-title="TURKSAT",KOZA TV HD
 http://193.235.65.225:9985/stream/channelid/1109429335?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",SERCEM TV
@@ -2922,7 +2922,7 @@ http://193.235.65.225:9985/stream/channelid/2127585789?profile=pass
 #EXTINF:-1 group-title="TURKSAT",TV 2020
 http://193.235.65.225:9985/stream/channelid/293265055?profile=pass
 
-#EXTINF:-1 group-title="TURKSAT",İLKE TV
+#EXTINF:-1 #EXTINF:0 tvg-logo="https://i.postimg.cc/wMBHFKPQ/1000583545.png" , group-title="TURKSAT",İLKE TV
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",AKSU TV
@@ -2939,7 +2939,7 @@ http://193.235.65.225:9985/stream/channelid/428254600?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",GUNEYDOGU TV
 http://193.235.65.225:9985/stream/channelid/1609319269?profile=pass
-
+#LOCKED
 #EXTINF:-1 group-title="TURKSAT",SZC
 http://193.235.65.225:9985/stream/channelid/2052938820?profile=pass
 
