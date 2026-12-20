@@ -24,3 +24,5 @@
 yedek.m3u
 # [İCRA EDİLDİ (84 kanal)] QRUP:TURKİYE 📡 | * | yenile |
 # [KANAL TAPILMADI] TURKSAT | T24 | logo | https://i.postimg.cc/MpPpwVrZ/T24-haber-sitesi-logo.jpg
+TURKSAT| İLKE TV| logo | https://i.postimg.cc/28psw0cn/1000583545.png
+TURKSAT| KOZA TV HD | logo | https://i.postimg.cc/XvhHvvT6/Screenshot-20261218-000912-Chrome.jpg
