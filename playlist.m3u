@@ -770,7 +770,7 @@ http://stream.mcquack.net/70/index.m3u8
 http://212.2.225.30:1935/live/site.stream/playlist.m3u8
 
 #EXTINF: -1 tvg-id="tvteam_:GE: Imedi" tvg-name="tvteam_:GE: Imedi" tvg-logo="http://stb.da-tv.vip/images/logo_chanel/IMEDIGE200.png" group-title="MDB 📡", Imedi TV
-https://tv.cdn.xsg.ge/imedihd/index.m3u8
+https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/index.m3u8
 
 #EXTINF: -1 tvg-id="tvteam_:GE: Rustavi 2" tvg-name="tvteam_:GE: Rustavi 2" tvg-logo="http://stb.da-tv.vip/images/logo_chanel/RUSTAVI200.png" group-title="MDB 📡", Rustavi 2
 http://nue01-edge01.itdc.ge/rustavi2hqnew/mpegts
@@ -1067,7 +1067,7 @@ http://qvnpbz2k.rostelekom.xyz/iptv/PYNV3ND2WZ7YHR/19024/index.m3u
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
 
 #EXTINF: -1 tvg-logo="https://brandslogos.com/wp-content/uploads/images/large/ziggo-logo.png" group-title="FUTBOL ⚽", ziggo sport
-http://qvnpbz2k.rostelekom.xyz/iptv/PYNV3ND2WZ7YHR/2561/index.m3u
+http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
 
 #EXTINF: -1 tvg-logo="https://tvprofil.com/img/kanali-logo/Arena_Sport_1_HR_logo_v2.png" group-title="FUTBOL ⚽", Arena sport 1
 http://88.212.15.50/live/test_arenasport/playlist.m3u8
@@ -2611,7 +2611,7 @@ http://193.235.65.225:9985/stream/channelid/2052679255?profile=pass
 http://193.235.65.225:9985/stream/channelid/182549873?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",A NEWS
-http://193.235.65.225:9985/stream/channelid/1183966058?profile=pass
+https://mumbai-edge.smartplaytv.in/DDNews/index.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",atv avrupa
 http://193.235.65.225:9985/stream/channelid/1179032316?profile=pass
