@@ -1133,9 +1133,9 @@ http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/530/index.m3u8
 
 #EXTINF: -1 tvg-id="2005" tvg-name="MATCH! Futbol 3" tvg-logo="https://m3u-editor.com/storage/channel-logos/2b214090-19a4-11ef-991c-59e5f6a26784/6777585/1169731711.png" group-title="FUTBOL ⚽", Матч! Футбол 3 SD 
 http://j3dha0rd.otttv.pw/iptv/99KH7UMY2Y5A2X5KECD2SRRX/522/index.m3u8
-
+#LOCKED
 #EXTINF:-1 tvg-id="cnn" tvg-logo="https://iptvx.one/picons/cnn.png" group-title="NEWS 📡",CNN
-https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_014/Stream/playlist.m3u8
+https://d3fzntptkfpmvg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6rc4k0y56fezj/CNNFAST_GB.m3u8
 
 #EXTINF:-1 tvg-id="CNNInt.TV" tvg-logo="https://graph.facebook.com/cnninternational/picture?width=320&height=320" group-title="NEWS 📡" tvg-name="CNN Internacional",CNN İnternational
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
