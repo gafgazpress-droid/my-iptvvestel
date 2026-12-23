@@ -26,4 +26,4 @@ yedek.m3u
 # [KANAL TAPILMADI] TURKSAT | T24 | logo | https://i.postimg.cc/MpPpwVrZ/T24-haber-sitesi-logo.jpg
 # [KANAL TAPILMADI] TURKSAT| İLKE TV| logo | https://i.postimg.cc/28psw0cn/1000583545.png
 # [KANAL TAPILMADI] TURKSAT| KOZA TV HD | logo | https://i.postimg.cc/XvhHvvT6/Screenshot-20261218-000912-Chrome.jpg
-NEWS 📡 | CNN | URL | https://d3fzntptkfpmvg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6rc4k0y56fezj/CNNFAST_GB.m3u8
+# [KANAL TAPILMADI] NEWS 📡 | CNN | URL | https://d3fzntptkfpmvg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6rc4k0y56fezj/CNNFAST_GB.m3u8
