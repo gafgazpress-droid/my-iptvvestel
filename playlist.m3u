@@ -123,7 +123,7 @@ http://flussonic.izone.az:80/xezertv/mono.m3u8
 http://185.32.44.154/xezertv/index.m3u8
 
 #EXTINF: -1 tvg-id="2553" tvg-logo="http://cdn.server-iptv.live/logo/tv/space-tv.png" group-title="AZERBAYCAN 📡", Space TV HD
-http://185.32.44.154/spacetv/index.m3u8
+https://operativmm.az/tvs/space/stream8/index.m3u8
 
 #EXTINF:-1 group-title="AZERBAYCAN 📡" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Space_TV_loqosu_%282021-2023%29.png/250px-Space_TV_loqosu_%282021-2023%29.png",Space TV AZ
 http://flussonic.izone.az:80/spacetv/index.m3u8
@@ -283,7 +283,7 @@ http://mfe.cliptv.az/dash/ATV_Turk_HDufk050056_re.ism/playlist.mpd
 http://185.32.44.154/atvturk/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Csm_239-101_import_eef1b9d1cc.png/revision/latest?cb=20170823184203" group-title="TURKİYE 📡",ATV Türkiye 
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 
@@ -758,7 +758,7 @@ https://iptv.prosto.tv/ch171/index.m3u8
 https://qazaqstantv-stream.qazcdn.com/international/international/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Qazaqstan.kz@HD" tvg-logo="https://i.imgur.com/oI8g396.png" group-title="MDB 📡",Qazaqstan HD (1080p)
-http://stream.mcquack.net/71/index.m3u8
+https://vs137.vcdn.biz/6aa0d03eb8d337c5a12c8275477af53a_megogo/live/hls/b/700_2490_4000/u_sid/0/o/229009131/rsid/15fbd560-a86a-45ca-8058-baf9f5f61c8e/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/45.80.208.174*asn/u_srvc/84416/u_did/web_MjE7M10AtBKsWN3CHzhzNBgiG7LkULPx/type.live/chunklist-sid8840242905769027046-b4000000.m3u8
 
 https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8
 
@@ -2454,7 +2454,7 @@ http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551767
 http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551768
 
 #EXTINF:-1 tvg-name="NOW HD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Ftpsbayxekmes.merlincdn.net%2Fimg%2Flogos%2Flogo.svg&output=png&w=400" group-title="TR ☀️ BONUS",NOW HD
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8
 
 #EXTINF:-1 tvg-name="Star TV HD" tvg-logo="https://media.startv.com.tr/star-tv/images/android-icon-192x192.png" group-title="TR ☀️ BONUS",Star TV HD
 https://yt.dunyanin-yabancisi.workers.dev/StarTVResmi.m3u8
