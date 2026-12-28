@@ -31,3 +31,4 @@ yedek.m3u
 # [KANAL TAPILMADI] NEWS 📡 | France 24 | kilidle |
 QRUP:TURKİYE 📡 | 24 | url | https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8?checkedby:iptvcat.net
 QRUP:TURKİYE 📡 | A HABER | url | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+
