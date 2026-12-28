@@ -34,13 +34,13 @@ http://185.32.44.154/arb24/index.m3u8
 http://185.32.44.154/arb24/index.m3u8
 
 #EXTINF: -1 tvg-logo="https://i.postimg.cc/ry97JfJr/In-Shot-20251027-110247292.png" group-title="AZERBAYCAN 📡", APA TV HD
-http://stream.apa.tv/apastream/index.m3u8
+http://stream.apa.tv/apastream/index.m3u8?checkedby:iptvcat.net
 
 #EXTINF: -1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/35/Apa.az_logo.svg" group-title="AZERBAYCAN 📡", apa tv 
-http://str1.yodacdn.net/apatv/playlist.m3u8
+http://stream.apa.tv/apastream/index.m3u8?checkedby:iptvcat.net
 
 #EXTINF:-1 tvg-id="APATv.az@SD" tvg-logo="https://i.imgur.com/2CSW4V4.png" group-title="AZERBAYCAN 📡",APA tv (1080p)
-http://stream.apa.tv/apastream/index.m3u8
+http://stream.apa.tv/apastream/index.m3u8?checkedby:iptvcat.net
 
 http://46.32.176.50/aptv/index.m3u8
 
@@ -106,7 +106,7 @@ http://flussonic.izone.az:80/azadazerbaycan/mono.m3u8
 http://stream.mcquack.net/35/index.m3u8
 
 #EXTINF: -1 tvg-logo="http://cdn.server-iptv.live/logo/tv/azad-tv.png" group-title="AZERBAYCAN 📡", Azad tv
-http://185.32.44.154/azadazerbaycan/index.m3u8
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8?checkedby:iptvcat.net
 
 https://str.yodacdn.net/atv/index.m3u8
 
@@ -130,7 +130,7 @@ http://flussonic.izone.az:80/spacetv/index.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/c1Qrztms/In-Shot-20251103-071346014.png" group-title="AZERBAYCAN 📡",SPACE AZ
 #EXTGRP:AZERBAYCAN 📡
-https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/space-tv.m3u8
+https://operativmm.az/tvs/space/stream8/index.m3u8?checkedby:iptvcat.net
 
 http://flussonic.izone.az:80/spacetv/index.m3u8
 
@@ -155,11 +155,11 @@ http://str.yodacdn.net/biznestv/tracks-v1a1/mono.ts.m3u8
 http://185.32.44.154/biznestv/index.m3u8
 
 #EXTINF: -1 tvg-id="2557" tvg-logo="https://upload.wikimedia.org/wikipedia/az/a/af/M%C9%99d%C9%99niyy%C9%99t_TV_loqo.png" group-title="AZERBAYCAN 📡", Medeniyyet TV 
-http://str.yodacdn.net/medeniyyettele/index.m3u8
+http://185.32.44.154/medeniyyet/index.m3u8?checkedby:iptvcat.net
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/0Q12yXPJ/M-d-niyy-t-TV-loqo.png" group-title="AZERBAYCAN 📡", MƏDƏNİYYƏT TV ᴴᴰ 
 #EXTGRP:AZERBAYCAN 📡
-http://str.yodacdn.net/medeniyyettele/index.m3u8
+http://185.32.44.154/medeniyyet/index.m3u8?checkedby:iptvcat.net
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/0Q12yXPJ/M-d-niyy-t-TV-loqo.png" group-title="AZERBAYCAN 📡", MƏDƏNİYYƏT
 https://az.cehennem.workers.dev/index.m3u8?ID=2
