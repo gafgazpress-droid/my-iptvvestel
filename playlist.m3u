@@ -291,7 +291,7 @@ http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 
 #EXTINF: -1 tvg-id="24TV.tr" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="TURKİYE 📡", tv24 tr
-https://tv.ensonhaber.com/tv24/tv24.m3u8
+https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8?checkedby:iptvcat.net
 
 #EXTINF: -1 tvg-id="24TV.tr" tvg-logo="https://i.postimg.cc/PqnxphCR/1000579931.png" group-title="TURKİYE 📡", 24 tv
 https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
