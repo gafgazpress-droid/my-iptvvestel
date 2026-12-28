@@ -29,6 +29,6 @@ yedek.m3u
 # [KANAL TAPILMADI] NEWS 📡 | CNN | URL | https://d3fzntptkfpmvg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6rc4k0y56fezj/CNNFAST_GB.m3u8
 # [İCRA EDİLDİ (1 kanal)] QRUP:NEWS 📡 | France 24 | url | https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8
 # [KANAL TAPILMADI] NEWS 📡 | France 24 | kilidle |
-QRUP:TURKİYE 📡 | 24 | url | https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8?checkedby:iptvcat.net
-QRUP:TURKİYE 📡 | A HABER | url | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+# [KANAL TAPILMADI] QRUP:TURKİYE 📡 | 24 | url | https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8?checkedby:iptvcat.net
+# [İCRA EDİLDİ (2 kanal)] QRUP:TURKİYE 📡 | A HABER | url | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 
