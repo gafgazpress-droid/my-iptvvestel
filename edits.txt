@@ -32,4 +32,9 @@ yedek.m3u
 # [KANAL TAPILMADI] QRUP:TURKİYE 📡 | 24 | url | https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8?checkedby:iptvcat.net
 # [İCRA EDİLDİ (2 kanal)] QRUP:TURKİYE 📡 | A HABER | url | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 # [İCRA EDİLDİ (1 kanal)] QRUP:TURKİYE 📡 | tv24 tr | url | https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8?checkedby:iptvcat.net
+QRUP:AZERBAYCAN 📡 | apa tv | url | http://stream.apa.tv/apastream/index.m3u8?checkedby:iptvcat.net
+QRUP:AZERBAYCAN 📡 | azad tv | url | https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8?checkedby:iptvcat.net
+QRUP:AZERBAYCAN 📡 | SPACE AZ | url | https://operativmm.az/tvs/space/stream8/index.m3u8?checkedby:iptvcat.net
+QRUP:AZERBAYCAN 📡 | medeniyyet TV | url | http://185.32.44.154/medeniyyet/index.m3u8?checkedby:iptvcat.net
+
 
