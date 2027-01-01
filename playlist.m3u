@@ -1252,7 +1252,7 @@ https://streams.uzunmuhalefet.com/stream/b8da99f4-56ae-4756-b733-b8a8a6099f39.m3
 https://telase.com.tr/garaveli/live/telase/telase/441.ts
 
 #EXTINF:-1 tvg-id="france24-en" tvg-logo="https://iptvx.one/picons/france24.png" group-title="NEWS 📡",France 24
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
+https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/kckRLh5/bfm.png" group-title="NEWS 📡",BFMTV
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
@@ -1548,7 +1548,7 @@ http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/2407/index.m3u8
 
 #EXTINF:0,Матч! Футбол 1 HD
 #EXTGRP:МАТЧ!
-http://91.205.196.18:8000/play/a030
+http://91.205.196.18:8000/play/a02z
 
 #EXTINF:0,Матч! Футбол 1 HD 50 orig
 #EXTGRP:МАТЧ!
@@ -1559,7 +1559,7 @@ http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/5072/index.m3u8
 http://faxyljp3.otttv.pw/iptv/DGVFKTU5Q3AR27/124/index.m3u8
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2044.png",Матч Футбол 1
-http://91.205.196.18:8000/play/a02z
+http://91.205.196.18:8000/play/a030
 
 #EXTINF:-1 group-title="МАТЧ!" tvg-logo="http://epg.one/img/2044.png",Матч Футбол 1 HD
 http://185.57.68.33/110/mpegts
