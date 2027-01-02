@@ -11,7 +11,7 @@ https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/chunklist.m3u8
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/7LfmZXmD/dman-TV-logo.png" group-title="AZERBAYCAN 📡",IDMAN TV
 #EXTGRP:AZERBAYCAN 📡
-https://str.yodacdn.net/idmantele/tracks-v1a1/mono.ts.m3u8
+http://172.110.210.14/gQUkHt52/jAZUsz6/2021633?checkedby:iptvcat.net
 
 #EXTINF: -1 tvg-logo="https://vipotv.com/wp-content/uploads/2020/07/idmantv.png" group-title="AZERBAYCAN 📡", IDMAN HD
 http://flussonic.izone.az:80/idmanaz/index.m3u8
@@ -103,14 +103,9 @@ http://185.32.44.154/azadazerbaycan/index.m3u8
 #EXTINF: -1 tvg-logo="https://i.postimg.cc/T1YxKZSh/785cfca9083712aedfed84b91a0f00e8.png" group-title="AZERBAYCAN 📡", ATV HD AZ
 http://flussonic.izone.az:80/azadazerbaycan/mono.m3u8
 
-http://stream.mcquack.net/35/index.m3u8
-
+#LOCKED
 #EXTINF: -1 tvg-logo="http://cdn.server-iptv.live/logo/tv/azad-tv.png" group-title="AZERBAYCAN 📡", Azad tv
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8?checkedby:iptvcat.net
-
-https://str.yodacdn.net/atv/index.m3u8
-
-http://flussonic.izone.az:80/atv/index.m3u8http://flussonic.izone.az:80/atv/index.m3u8
 
 #EXTINF: -1 tvg-logo="https://vipotv.com/wp-content/uploads/2024/05/xazar-izle-vipotv.png" group-title="AZERBAYCAN 📡", XƏZƏR TV
 https://xezer.tvstream.az/hls/stream/index.m3u8
@@ -179,6 +174,9 @@ http://flussonic.izone.az:80/muztvaz/mono.m3u8
 #EXTGRP:AZERBAYCAN 📡
 http://185.32.44.154/muztvaz/index.m3u8
 
+#EXTINF:0 tvg-country="AZ" tvg-logo="https://i.postimg.cc/65tjnCMJ/ayaztvaz-tvlive-djmj.png" group-title="AZERBAYCAN 📡",Ayaz TV HD
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8?checkedby:iptvcat.net
+
 #EXTINF:0 tvg-logo="https://i.postimg.cc/6prVYgqM/tmbtaz-png.png" group-title="AZERBAYCAN 📡",TMB ᴴᴰ 
 #EXTGRP:AZERBAYCAN 📡
 http://185.32.44.154/tmb/index.m3u8
@@ -229,7 +227,7 @@ https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8
 #EXTINF: -1 tvg-id="Showtv.com.tr" tvg-name="Show TV" tvg-logo="https://i.postimg.cc/PJrpQfNj/Show-TV-logo-svg.png" group-title="TURKİYE 📡", SHOW 
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
 
-http://105894.fly24.be:80/BurakKarakaya/pynW9rPDw1b/42
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8?checkedby:iptvcat.net
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/PJrpQfNj/Show-TV-logo-svg.png" group-title="TURKİYE 📡", Show tv
 https://yt.dunyanin-yabancisi.workers.dev/showtv.m3u8
@@ -300,6 +298,9 @@ https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 
 http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551772
+#LOCKED
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="TURKİYE 📡",360
+https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8?checkedby:iptvcat.net
 
 #EXTINF: -1 tvg-id="TV8.tr" tvg-name="TV8" tvg-logo="http://cdn.server-iptv.live/logo/tv/tv8-tr.png" group-title="TURKİYE 📡", TV 8 HD
 http://185.32.44.154/tv8/index.m3u8
@@ -348,6 +349,9 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/s
 
 #EXTINF: -1 tvg-id="SozcuTV.tr" tvg-name="Sözcü TV" tvg-logo="https://i.postimg.cc/XJqHZS6q/IMG-d9d9fe70-304a-42a4-9be6-690bb0708fa8.png" group-title="TURKİYE 📡", SozcuTV
 http://ru3.hls.gd/ch2485/mono.m3u8?token=gasanov.v2_LkE6UjQW2zOV0YBKN6HY8qfaoPYjMPd328RrSoBGLtyjRWEcDZLPQJNntuCeieN-w3cA-8sCSZVi
+#LOCKED
+#EXTINF:0 tvg-country="TR" tvg-logo="https://i.postimg.cc/MTsT571d/logo.png" group-title="TURKİYE 📡",Ilke TV
+https://stream.ilketv.com.tr/hls/ilkecanli.m3u8?checkedby:iptvcat.net
 
 #EXTINF:0 tvg-logo="https://i.postimg.cc/hG4xP5Lx/In-Shot-20260112-111559893.png" group-title="TURKİYE 📡",CNN TÜRK
 http://85.117.61.84/cnnturk/index.m3u8
@@ -397,7 +401,7 @@ https://dogus.daioncdn.net/ntv/ntv.m3u8?app=7c4bb802-0c41-409e-8cd2-799984995694
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0N7yKbzF/ei-1792516067077-removebg-preview.png" group-title="TURKİYE 📡",NTV HD TR
 http://185.32.44.154/ntvturk/index.m3u8
 
-#EXTINF:-1  group-title="TURKİYE 📡"  tvg-id="tv100.com.tr" ,tv100
+#EXTINF:-1  group-title="TURKİYE 📡"  tvg-id="tv100.com.tr" ,tv 100
 https://tv.ensonhaber.com/tv100/tv100.m3u8
 
 #EXTINF: -1 tvg-id="TV100.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/0/0f/TV100_logo.png" group-title="TURKİYE 📡", TV100 tr
