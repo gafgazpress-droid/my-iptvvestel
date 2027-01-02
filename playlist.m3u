@@ -281,7 +281,7 @@ http://mfe.cliptv.az/dash/ATV_Turk_HDufk050056_re.ism/playlist.mpd
 http://185.32.44.154/atvturk/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cc/Csm_239-101_import_eef1b9d1cc.png/revision/latest?cb=20170823184203" group-title="TURKİYE 📡",ATV Türkiye 
-https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 
 http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 
@@ -298,6 +298,7 @@ https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 
 http://1063.4037619.xyz:80/ayi66/AAcBUtAhdr/551772
+
 #LOCKED
 #EXTINF:0 tvg-country="TR" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="TURKİYE 📡",360
 https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8?checkedby:iptvcat.net
@@ -349,6 +350,7 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/s
 
 #EXTINF: -1 tvg-id="SozcuTV.tr" tvg-name="Sözcü TV" tvg-logo="https://i.postimg.cc/XJqHZS6q/IMG-d9d9fe70-304a-42a4-9be6-690bb0708fa8.png" group-title="TURKİYE 📡", SozcuTV
 http://ru3.hls.gd/ch2485/mono.m3u8?token=gasanov.v2_LkE6UjQW2zOV0YBKN6HY8qfaoPYjMPd328RrSoBGLtyjRWEcDZLPQJNntuCeieN-w3cA-8sCSZVi
+
 #LOCKED
 #EXTINF:0 tvg-country="TR" tvg-logo="https://i.postimg.cc/MTsT571d/logo.png" group-title="TURKİYE 📡",Ilke TV
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8?checkedby:iptvcat.net
@@ -2313,7 +2315,7 @@ http://185.121.1.163:8083/Kineko/index.m3u8
 http://91.205.196.7:8000/play/a02p
 
 #EXTINF:-1 group-title="IZONE", Че
-http://5.188.221.43:8080/play/che
+http://176.113.48.221:8986/82
 
 #EXTINF:-1 group-title="IZONE", Звезда
 http://46.32.176.50/zvezda/index.m3u8
@@ -2644,7 +2646,7 @@ https://dash4.antik.sk/live/test_uatv/playlist.m3u8
 http://193.235.65.225:9985/stream/channelid/1115577229?profile=pass
 
 #EXTINF:-1 group-title="TURKSAT",KANAL 32
-https://canal32-lineaire.b-cdn.net/master.m3u8
+https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8
 
 #EXTINF:-1 group-title="TURKSAT",KON TV
 http://193.235.65.225:9985/stream/channelid/1261827984?profile=pass
